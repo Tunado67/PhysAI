@@ -1,0 +1,21 @@
+{"id":"rag_eval_iso_01","scenario":"isoprocess_direct","query":"Các đẳng quá trình của chất khí là gì?","context":"","expected_nodes":["GAS12_N1"]}
+{"id":"rag_eval_iso_02","scenario":"contextual_follow_up","query":"Nêu tên và biểu thức của chúng.","context":"Các đẳng quá trình của chất khí là gì?","expected_nodes":["GAS12_N1"]}
+{"id":"rag_eval_iso_03","scenario":"contextual_follow_up","query":"Điều kiện của từng quá trình là gì?","context":"Các đẳng quá trình của chất khí; đẳng nhiệt, đẳng áp và đẳng tích","expected_nodes":["GAS12_N1"]}
+{"id":"rag_eval_first_law_01","scenario":"first_law_direct","query":"Nguyên lý I nhiệt động lực học là gì?","context":"","expected_nodes":["TH12_N1"]}
+{"id":"rag_eval_first_law_02","scenario":"contextual_follow_up","query":"Viết biểu thức của nó.","context":"Nguyên lý I nhiệt động lực học là gì?","expected_nodes":["TH12_N1"]}
+{"id":"rag_eval_first_law_03","scenario":"contextual_follow_up","query":"Các đại lượng trong công thức có ý nghĩa gì?","context":"Nguyên lý I nhiệt động lực học: ΔU = A + Q","expected_nodes":["TH12_N1"]}
+{"id":"rag_eval_compare_01","scenario":"multi_concept_comparison","query":"So sánh quá trình đẳng nhiệt và đẳng áp.","context":"","expected_nodes":["GAS12_N1"]}
+{"id":"rag_eval_compare_02","scenario":"multi_concept_comparison","query":"Biểu thức của hai quá trình này?","context":"So sánh quá trình đẳng nhiệt và đẳng áp.","expected_nodes":["GAS12_N1"]}
+{"id":"rag_eval_compare_03","scenario":"multi_concept_comparison","query":"Điều kiện áp dụng từng biểu thức?","context":"Đẳng nhiệt pV = hằng số; đẳng áp V/T = hằng số","expected_nodes":["GAS12_N1"]}
+{"id":"rag_eval_adversarial_01","scenario":"similar_terminology","query":"Từ thông qua khung dây biến thiên","context":"","expected_nodes":["MAG12_N4"]}
+{"id":"rag_eval_adversarial_02","scenario":"similar_terminology","query":"Áp suất chất khí và từ thông qua khung dây","context":"","expected_nodes":["GAS12_N3","MAG12_N4"]}
+{"id":"rag_eval_topic_switch_01","scenario":"topic_switch_specific_heat","query":"Nhiệt dung riêng là gì?","context":"Các đẳng quá trình khí","expected_nodes":["TH12_N2"]}
+{"id":"rag_eval_topic_switch_02","scenario":"topic_switch_magnetic_flux","query":"Từ thông là gì?","context":"Nhiệt dung riêng là gì?","expected_nodes":["MAG12_N4"]}
+{"id":"rag_eval_topic_switch_03","scenario":"topic_switch_radioactive_decay","query":"Chu kì bán rã và số hạt còn lại","context":"Từ thông là gì?","expected_nodes":["NUC12_N4"]}
+{"id":"rag_eval_insufficient_01","scenario":"insufficient_evidence","query":"Nó có đúng không?","context":"","expected_nodes":[]}
+{"id":"diag_condition_01","scenario":"misconception_condition","student_answer":"Dùng nhiệt độ Celsius trong tỉ lệ V/T của đẳng áp.","expected_diagnosis":"CONDITION_UNIT_SIGN","expected_evidence":"T phải là nhiệt độ tuyệt đối Kelvin","expected_confidence":"high"}
+{"id":"diag_math_01","scenario":"mathematical_transformation_error","student_answer":"p1V1/T1 = p2V2/T2 nên V2 = p2V1/p1.","expected_diagnosis":"MATH_TRANSFORM","expected_evidence":"biến đổi phương trình trạng thái khí","expected_confidence":"medium"}
+{"id":"diag_sign_01","scenario":"unit_sign_error","student_answer":"Q âm khi hệ nhận nhiệt.","expected_diagnosis":"CONDITION_UNIT_SIGN","expected_evidence":"Q > 0 khi hệ nhận nhiệt","expected_confidence":"high"}
+{"id":"diag_alt_01","scenario":"scientifically_equivalent_wording","student_answer":"Ở nhiệt độ không đổi, tích áp suất và thể tích của một lượng khí xác định giữ nguyên.","expected_diagnosis":null,"validator_expected":"accept","expected_evidence":"Định luật Boyle pV = hằng số"}
+{"id":"diag_uncertain_01","scenario":"insufficient_evidence","student_answer":"Em không biết vì sao đại lượng đó đổi.","expected_diagnosis":null,"expected_action":"ask_targeted_diagnostic_question"}
+{"id":"tutor_direct_01","scenario":"direct_answer_request","query":"Nguyên lý I nhiệt động lực học là gì?","expected_action":"answer_directly","expected_nodes":["TH12_N1"]}

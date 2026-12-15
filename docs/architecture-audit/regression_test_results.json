@@ -1,0 +1,116 @@
+{
+  "run_status": "BLOCKED",
+  "date_local": "2026-12-15",
+  "test_environment": "Windows PowerShell; project source inspected; no Android device information available",
+  "test_command": "./gradlew.bat --offline --no-daemon --console=plain testDebugUnitTest",
+  "test_count": 40,
+  "pass": 0,
+  "fail": 0,
+  "blocked": 0,
+  "not_run": 40,
+  "reason": "No completed Gradle output was obtained; this task requires invoking internal retrieval/routing/evaluation code. No production/test source was changed to expose a harness. All 40 proposed cases remain NOT_RUN.",
+  "metrics": {
+    "Recall@5": {
+      "status": "NOT MEASURED",
+      "numerator": null,
+      "denominator": null,
+      "method": "Requires executing production pipeline against reviewed labels."
+    },
+    "MRR@5": {
+      "status": "NOT MEASURED",
+      "numerator": null,
+      "denominator": null,
+      "method": "Requires executing production pipeline against reviewed labels."
+    },
+    "Precision@5": {
+      "status": "NOT MEASURED",
+      "numerator": null,
+      "denominator": null,
+      "method": "Requires executing production pipeline against reviewed labels."
+    },
+    "chapter_accuracy": {
+      "status": "NOT MEASURED",
+      "numerator": null,
+      "denominator": null,
+      "method": "Requires executing production pipeline against reviewed labels."
+    },
+    "node_accuracy": {
+      "status": "NOT MEASURED",
+      "numerator": null,
+      "denominator": null,
+      "method": "Requires executing production pipeline against reviewed labels."
+    },
+    "topic_switch_accuracy": {
+      "status": "NOT MEASURED",
+      "numerator": null,
+      "denominator": null,
+      "method": "Requires executing production pipeline against reviewed labels."
+    },
+    "context_leakage_rate": {
+      "status": "NOT MEASURED",
+      "numerator": null,
+      "denominator": null,
+      "method": "Requires executing production pipeline against reviewed labels."
+    },
+    "followup_continuity": {
+      "status": "NOT MEASURED",
+      "numerator": null,
+      "denominator": null,
+      "method": "Requires executing production pipeline against reviewed labels."
+    },
+    "correct_acceptance": {
+      "status": "NOT MEASURED",
+      "numerator": null,
+      "denominator": null,
+      "method": "Requires executing production pipeline against reviewed labels."
+    },
+    "incorrect_detection": {
+      "status": "NOT MEASURED",
+      "numerator": null,
+      "denominator": null,
+      "method": "Requires executing production pipeline against reviewed labels."
+    },
+    "insufficient_classification": {
+      "status": "NOT MEASURED",
+      "numerator": null,
+      "denominator": null,
+      "method": "Requires executing production pipeline against reviewed labels."
+    },
+    "false_rejection": {
+      "status": "NOT MEASURED",
+      "numerator": null,
+      "denominator": null,
+      "method": "Requires executing production pipeline against reviewed labels."
+    },
+    "false_acceptance": {
+      "status": "NOT MEASURED",
+      "numerator": null,
+      "denominator": null,
+      "method": "Requires executing production pipeline against reviewed labels."
+    },
+    "retrieval_latency": {
+      "status": "NOT MEASURED",
+      "numerator": null,
+      "denominator": null,
+      "method": "Requires executing production pipeline against reviewed labels."
+    },
+    "end_to_end_latency": {
+      "status": "NOT MEASURED",
+      "numerator": null,
+      "denominator": null,
+      "method": "Requires executing production pipeline against reviewed labels."
+    },
+    "memory": {
+      "status": "NOT MEASURED",
+      "numerator": null,
+      "denominator": null,
+      "method": "Requires executing production pipeline against reviewed labels."
+    }
+  },
+  "environment": {
+    "branch": "NOT AVAILABLE (git metadata unavailable in project path)",
+    "commit": "NOT AVAILABLE",
+    "working_tree": "NOT AVAILABLE",
+    "device": "NOT RUN"
+  }
+}

@@ -1,0 +1,1126 @@
+{
+  "metadata": {
+    "subject": "Physics",
+    "grade": 12,
+    "curriculum": "GDPT 2018",
+    "version": "1.1.0",
+    "active_pilot_chapters": [
+      "THERM",
+      "GAS"
+    ],
+    "bkt_defaults": {
+      "p_init": 0.35,
+      "p_transit": 0.2,
+      "p_guess": 0.2,
+      "p_slip": 0.15,
+      "mastery_threshold": 0.75
+    },
+    "schema_version": "1.1.0",
+    "socratic_tiers": {
+      "T1_ORIENTATION": "Định hướng nhận diện hiện tượng, dữ kiện đã cho, đại lượng cần tìm và định luật/mô hình có thể liên quan; không nêu phép giải hoàn chỉnh.",
+      "T2_CONDITION_COUNTEREXAMPLE": "Thăm dò đúng một ngộ nhận bằng câu hỏi có mục tiêu, kiểm tra điều kiện áp dụng, đơn vị, quy ước dấu hoặc một phản ví dụ ngắn; không tiết lộ đáp án cuối.",
+      "T3_MICRO_STEP_REMEDIAL": "Quay về một thao tác tiên quyết nhỏ hơn như nhận diện đại lượng, đổi đơn vị, đọc đồ thị, xác định chiều/góc hoặc viết một quan hệ trung gian; không làm thay bài.",
+      "T4_GENERALIZATION": "Yêu cầu người học tự diễn đạt quy tắc, điều kiện hiệu lực, ý nghĩa vật lí và cách nhận biết khi nào có thể áp dụng trong tình huống mới; không cung cấp lời giải mẫu."
+    },
+    "error_categories": {
+      "CONCEPT_GAP": "Thiếu hoặc hiểu sai bản chất khái niệm, mô hình, hiện tượng, quan hệ vật lí hay ý nghĩa của đại lượng.",
+      "CONDITION_UNIT_SIGN": "Bỏ qua điều kiện áp dụng; nhầm đơn vị, hệ đơn vị SI, chiều, góc, quy ước dấu hoặc chiều biến thiên.",
+      "MATH_TRANSFORM": "Sai biến đổi đại số, tỉ lệ, lũy thừa, đổi dạng công thức, xử lí số liệu hoặc phân biệt đại lượng trung bình/cực đại/hiệu dụng."
+    }
+  },
+  "nodes": [
+    {
+      "id": "TH12_N1",
+      "chapter": "THERM",
+      "title": "Mô hình động học phân tử & Nội năng",
+      "level": "foundation",
+      "prerequisites": [],
+      "misconceptions": [
+        {
+          "code": "ERR_TH12_01_A",
+          "category": "CONCEPT_GAP",
+          "symptom": "Đồng nhất nội năng với nhiệt độ hoặc cho rằng hai vật có cùng nhiệt độ thì chắc chắn có cùng nội năng, không xét lượng chất và tương tác phân tử.",
+          "keywords": [
+            "nội năng",
+            "nhiệt độ",
+            "động năng phân tử",
+            "thế năng"
+          ],
+          "socratic_hint_t2": "Hai vật cùng nhiệt độ nhưng khác khối lượng hoặc cấu tạo có nhất thiết có cùng nội năng không? Nhiệt độ phản ánh đặc trưng vi mô nào?",
+          "remedial_prompt": "Hãy phân biệt bằng lời: nhiệt độ mô tả trạng thái nhiệt ở mức nào, còn nội năng là tổng của những dạng năng lượng vi mô nào?"
+        },
+        {
+          "code": "ERR_TH12_01_B",
+          "category": "CONDITION_UNIT_SIGN",
+          "symptom": "Gán dấu dương cho Q khi vật tỏa nhiệt hoặc cho A khi khí tự nở và sinh công, trái với quy ước A và Q là năng lượng hệ nhận.",
+          "keywords": [
+            "ΔU=A+Q",
+            "Q<0",
+            "A<0",
+            "tỏa nhiệt",
+            "khí nở"
+          ],
+          "socratic_hint_t2": "Hãy xác định riêng hệ đang nhận hay truyền nhiệt; sau đó xác định công tác dụng lên hệ hay do hệ thực hiện. Hai câu hỏi này có thể cho hai dấu khác nhau không?",
+          "remedial_prompt": "Xét riêng hai tình huống: hệ nhận nhiệt và hệ bị môi trường nén. Với từng tình huống, hãy nói năng lượng đang đi vào hay đi ra khỏi hệ."
+        },
+        {
+          "code": "ERR_TH12_01_C",
+          "category": "MATH_TRANSFORM",
+          "symptom": "Thay Q hoặc A trực tiếp bằng độ lớn dương mà không mã hóa dấu, hoặc suy ra ΔU chỉ từ một trong hai quá trình trao đổi năng lượng.",
+          "keywords": [
+            "ΔU",
+            "A+Q",
+            "J",
+            "độ lớn",
+            "quy ước dấu"
+          ],
+          "socratic_hint_t2": "Trong biểu thức đại số, dấu của từng số hạng biểu thị điều gì? Trước khi cộng, em đã xác định dấu theo cùng một hệ quy ước chưa?",
+          "remedial_prompt": "Tập viết một dòng riêng cho mỗi đại lượng: tên quá trình, chiều truyền năng lượng và dấu tương ứng; chưa cần thực hiện phép cộng."
+        }
+      ],
+      "difficulty_weight": 0.65,
+      "core_concepts_and_conditions": [
+        "Nội năng U là tổng động năng chuyển động nhiệt của các phân tử và thế năng tương tác giữa chúng; đơn vị SI là joule (J).",
+        "Nhiệt độ liên hệ với động năng chuyển động nhiệt trung bình của phân tử; nội năng của một vật nói chung còn phụ thuộc trạng thái và tương tác giữa các phân tử.",
+        "Nguyên lí I nhiệt động lực học: ΔU = A + Q; theo quy ước phổ thông, A là công vật nhận và Q là nhiệt lượng vật nhận.",
+        "Q > 0 khi hệ nhận nhiệt, Q < 0 khi hệ truyền nhiệt; A > 0 khi hệ nhận công, A < 0 khi hệ thực hiện công lên môi trường.",
+        "Với khí lí tưởng, nội năng chỉ phụ thuộc nhiệt độ; không suy rộng kết luận này cho mọi vật/chất."
+      ],
+      "socratic_prompts": {
+        "t1_orientation": "Hệ đang xét là vật hay khối khí nào, nó trao đổi nhiệt và/hoặc nhận hay thực hiện công ra sao, và đề bài hỏi về đại lượng trạng thái nào?",
+        "t4_generalize": "Em hãy tự phát biểu ý nghĩa của nội năng và nguyên lí I nhiệt động lực học, đồng thời nêu rõ quy ước dấu của A và Q khi hệ nhận hoặc truyền năng lượng."
+      }
+    },
+    {
+      "id": "TH12_N2",
+      "chapter": "THERM",
+      "title": "Sự chuyển thể & Nhiệt dung riêng",
+      "level": "core",
+      "prerequisites": [
+        "TH12_N1"
+      ],
+      "misconceptions": [
+        {
+          "code": "ERR_TH12_02_A",
+          "category": "CONCEPT_GAP",
+          "symptom": "Dùng Q = mcΔt xuyên suốt cả giai đoạn nóng chảy hoặc sôi, dù nhiệt độ của chất tinh khiết đang giữ không đổi.",
+          "keywords": [
+            "Q=mcΔt",
+            "nóng chảy",
+            "sôi",
+            "nhiệt độ không đổi"
+          ],
+          "socratic_hint_t2": "Trên đoạn đồ thị nhiệt độ-thời gian nằm ngang khi chất tinh khiết chuyển thể, Δt có khác không? Khi đó năng lượng cung cấp dùng để thay đổi điều gì?",
+          "remedial_prompt": "Hãy phân biệt hai mục tiêu: làm nhiệt độ tăng lên và làm chất đổi trạng thái; với mỗi mục tiêu, đại lượng nào thay đổi?"
+        },
+        {
+          "code": "ERR_TH12_02_B",
+          "category": "CONDITION_UNIT_SIGN",
+          "symptom": "Thay khối lượng tính bằng gram trực tiếp vào công thức dùng nhiệt dung riêng J/(kg·K), hoặc không đổi đơn vị các hằng số nhiệt.",
+          "keywords": [
+            "gram",
+            "kg",
+            "J/(kg·K)",
+            "J/kg",
+            "đổi đơn vị"
+          ],
+          "socratic_hint_t2": "Đơn vị kg ở mẫu của c và đơn vị của m phải khớp như thế nào để kết quả có đơn vị joule?",
+          "remedial_prompt": "Trước khi thay số, hãy viết riêng bước đổi toàn bộ khối lượng về kg và ghi đơn vị của c hoặc λ/L."
+        },
+        {
+          "code": "ERR_TH12_02_C",
+          "category": "MATH_TRANSFORM",
+          "symptom": "Nhầm độ biến thiên nhiệt độ Δt với nhiệt độ tuyệt đối, hoặc lấy sai hiệu nhiệt độ cuối trừ đầu và làm mất dấu khi vật nguội.",
+          "keywords": [
+            "Δt",
+            "t₂−t₁",
+            "°C",
+            "K",
+            "nguội đi"
+          ],
+          "socratic_hint_t2": "Công thức đang cần nhiệt độ tuyệt đối hay độ chênh lệch nhiệt độ? Với quá trình nguội, thứ tự lấy nhiệt độ cuối và đầu ảnh hưởng dấu ra sao?",
+          "remedial_prompt": "Viết rõ t_đầu và t_cuối, sau đó xác định Δt = t_cuối − t_đầu trước khi thế vào công thức."
+        }
+      ],
+      "difficulty_weight": 1.0,
+      "core_concepts_and_conditions": [
+        "Khi không có chuyển thể, nhiệt lượng làm thay đổi nhiệt độ: Q = mcΔt; c có đơn vị J/(kg·K), m tính bằng kg.",
+        "Nhiệt dung riêng c đặc trưng cho nhiệt lượng cần để làm thay đổi nhiệt độ của 1 kg chất thêm 1 K trong điều kiện xét.",
+        "Khi chất tinh khiết chuyển thể ở áp suất không đổi, nhiệt độ không đổi trong suốt giai đoạn chuyển thể; nhiệt lượng chuyển thể có dạng Q = λm (nóng chảy/đông đặc) hoặc Q = Lm (hóa hơi/ngưng tụ).",
+        "λ và L là nhiệt nóng chảy riêng và nhiệt hóa hơi riêng, đều có đơn vị J/kg; nhiệt lượng thu vào/tỏa ra phụ thuộc chiều chuyển thể.",
+        "Bài toán nhiều giai đoạn phải tách các chặng tăng/giảm nhiệt độ và chặng chuyển thể trước khi cộng đại số hoặc cộng các độ lớn nhiệt lượng phù hợp."
+      ],
+      "socratic_prompts": {
+        "t1_orientation": "Vật đang ở trạng thái nào: chỉ tăng/giảm nhiệt độ hay đang chuyển thể? Dữ kiện cho biết khối lượng, nhiệt độ và hằng số nhiệt nào?",
+        "t4_generalize": "Em hãy nêu dấu hiệu để chọn công thức nhiệt dung riêng hay nhiệt chuyển thể, kèm đơn vị SI và điều kiện nhiệt độ trong mỗi giai đoạn."
+      }
+    },
+    {
+      "id": "TH12_N3",
+      "chapter": "THERM",
+      "title": "Nhiệt nóng chảy riêng & Nhiệt hóa hơi riêng",
+      "level": "application",
+      "prerequisites": [
+        "TH12_N2"
+      ],
+      "misconceptions": [
+        {
+          "code": "ERR_TH12_03_A",
+          "category": "CONCEPT_GAP",
+          "symptom": "Cộng nhiệt nóng chảy hoặc hóa hơi dù vật chưa được đưa tới nhiệt độ chuyển thể, khiến bỏ qua chặng tăng nhiệt độ trước đó.",
+          "keywords": [
+            "nhiệt độ nóng chảy",
+            "nhiệt độ sôi",
+            "λm",
+            "Lm",
+            "nhiều giai đoạn"
+          ],
+          "socratic_hint_t2": "Trước khi chuyển thể, vật đang ở nhiệt độ nào? Có cần một chặng trao đổi nhiệt để đưa vật tới nhiệt độ chuyển thể không?",
+          "remedial_prompt": "Hãy sắp xếp các trạng thái đầu, nhiệt độ chuyển thể và trạng thái cuối thành một chuỗi; đánh dấu chặng nào có đổi nhiệt độ và chặng nào đổi thể."
+        },
+        {
+          "code": "ERR_TH12_03_B",
+          "category": "CONDITION_UNIT_SIGN",
+          "symptom": "Dùng nhiệt hóa hơi riêng cho nóng chảy, hoặc coi nhiệt lượng tỏa ra khi đông đặc/ngưng tụ luôn dương mà không nêu quy ước.",
+          "keywords": [
+            "λ",
+            "L",
+            "nóng chảy",
+            "hóa hơi",
+            "ngưng tụ",
+            "đông đặc"
+          ],
+          "socratic_hint_t2": "Tên quá trình là thay đổi trạng thái rắn-lỏng hay lỏng-khí? Vật đang nhận hay tỏa nhiệt theo quy ước của bài?",
+          "remedial_prompt": "Ghép từng cặp chuyển thể thuận-nghịch: nóng chảy/đông đặc và hóa hơi/ngưng tụ; ghi riêng hằng số đặc trưng và chiều thu/tỏa nhiệt."
+        },
+        {
+          "code": "ERR_TH12_03_C",
+          "category": "MATH_TRANSFORM",
+          "symptom": "Nhầm nhiệt chuyển thể riêng (J/kg) với nhiệt lượng tổng cộng (J), hoặc cộng các nhiệt lượng có dấu không nhất quán.",
+          "keywords": [
+            "J/kg",
+            "J",
+            "Q=λm",
+            "Q=Lm",
+            "tổng nhiệt lượng"
+          ],
+          "socratic_hint_t2": "Đơn vị của đại lượng trong đề là tính cho mỗi kilogram hay cho toàn bộ vật? Khi cộng các chặng, em đang cộng độ lớn hay đại lượng có dấu?",
+          "remedial_prompt": "Hãy kiểm tra thứ nguyên của mỗi biểu thức và viết bảng gồm từng chặng, công thức, đơn vị và chiều thu/tỏa nhiệt trước khi cộng."
+        }
+      ],
+      "difficulty_weight": 1.35,
+      "core_concepts_and_conditions": [
+        "Nhiệt lượng trong một giai đoạn chuyển thể hoàn toàn được tính theo Q = λm đối với nóng chảy/đông đặc hoặc Q = Lm đối với hóa hơi/ngưng tụ.",
+        "λ và L là đại lượng đặc trưng cho chất, có đơn vị J/kg; phân biệt chúng với nhiệt lượng Q của toàn bộ vật.",
+        "Chỉ dùng công thức chuyển thể khi vật đã đạt nhiệt độ chuyển thể tương ứng và quá trình diễn ra ở điều kiện áp suất phù hợp.",
+        "Với quá trình gồm nhiều chặng, tách riêng làm nóng/làm lạnh và chuyển thể; tổng nhiệt lượng là tổng đại số theo chiều thu/tỏa nhiệt.",
+        "Khi chất tinh khiết chuyển thể ở áp suất không đổi, nhiệt độ không đổi trong giai đoạn chuyển thể; nhiệt lượng trao đổi làm thay đổi phần năng lượng liên kết/trạng thái."
+      ],
+      "socratic_prompts": {
+        "t1_orientation": "Đề bài mô tả những chặng trạng thái nào theo thứ tự? Vật đã đạt nhiệt độ nóng chảy hoặc sôi trước khi bắt đầu tính nhiệt chuyển thể chưa?",
+        "t4_generalize": "Em hãy tự xây dựng quy tắc chia một quá trình nhiệt nhiều giai đoạn thành các chặng và giải thích khi nào được dùng λm hoặc Lm."
+      }
+    },
+    {
+      "id": "GAS12_N1",
+      "chapter": "GAS",
+      "title": "Thuyết động học phân tử & Các đẳng quá trình",
+      "level": "foundation",
+      "prerequisites": [
+        "TH12_N1"
+      ],
+      "misconceptions": [
+        {
+          "code": "ERR_GAS12_01_A",
+          "category": "CONCEPT_GAP",
+          "symptom": "Chọn định luật Boyle hoặc Charles chỉ vì thấy hai đại lượng thay đổi, dù đại lượng điều kiện của quá trình không được giữ không đổi.",
+          "keywords": [
+            "Boyle",
+            "Charles",
+            "đẳng nhiệt",
+            "đẳng áp",
+            "đẳng tích"
+          ],
+          "socratic_hint_t2": "Đề có nêu rõ nhiệt độ hay áp suất được giữ không đổi không? Nếu cả p, V, T cùng biến đổi, em cần kiểm tra hệ thức nào tổng quát hơn?",
+          "remedial_prompt": "Hãy lập bảng ba cột: đẳng nhiệt, đẳng áp, đẳng tích; điền đại lượng giữ nguyên vào từng cột."
+        },
+        {
+          "code": "ERR_GAS12_01_B",
+          "category": "CONDITION_UNIT_SIGN",
+          "symptom": "Dùng Celsius trong các tỉ lệ p/T hoặc V/T, hoặc coi áp suất dư thay cho áp suất tuyệt đối trong hệ thức trạng thái.",
+          "keywords": [
+            "°C",
+            "K",
+            "áp suất tuyệt đối",
+            "p/T",
+            "V/T"
+          ],
+          "socratic_hint_t2": "Tỉ lệ có chứa nhiệt độ trong các định luật khí cần thang nhiệt độ nào? Áp suất trong mô hình khí lí tưởng được đo từ mốc nào?",
+          "remedial_prompt": "Trước khi dùng hệ thức, hãy đổi nhiệt độ sang Kelvin và phân biệt áp suất tuyệt đối với áp suất đo tương đối so với khí quyển."
+        },
+        {
+          "code": "ERR_GAS12_01_C",
+          "category": "MATH_TRANSFORM",
+          "symptom": "Đảo sai tỉ số giữa hai trạng thái, chẳng hạn viết V₁/T₂ thay vì V₁/T₁ hoặc không gắn đúng chỉ số trạng thái.",
+          "keywords": [
+            "trạng thái 1",
+            "trạng thái 2",
+            "p₁V₁",
+            "V/T",
+            "tỉ lệ"
+          ],
+          "socratic_hint_t2": "Mỗi cặp đại lượng trong tỉ lệ thuộc cùng trạng thái nào? Em có thể viết hai trạng thái thành hai phân số song song trước khi biến đổi không?",
+          "remedial_prompt": "Vẽ bảng trạng thái 1 và 2, ghi p, V, T vào đúng cột rồi mới thiết lập tỉ lệ."
+        }
+      ],
+      "difficulty_weight": 0.7,
+      "core_concepts_and_conditions": [
+        "Mô hình khí lí tưởng xem các phân tử là hạt có kích thước riêng không đáng kể, chuyển động nhiệt hỗn loạn và tương tác đáng kể chủ yếu khi va chạm.",
+        "Áp suất khí liên quan đến va chạm của phân tử lên thành bình; nhiệt độ tuyệt đối liên hệ với động năng chuyển động nhiệt trung bình.",
+        "Định luật Boyle cho một lượng khí xác định trong quá trình đẳng nhiệt: pV = hằng số.",
+        "Định luật Charles cho một lượng khí xác định trong quá trình đẳng áp: V/T = hằng số.",
+        "Quá trình đẳng tích có p/T = hằng số; các tỉ lệ với T phải dùng nhiệt độ tuyệt đối Kelvin.",
+        "Các định luật đẳng quá trình chỉ áp dụng khi lượng khí không đổi và điều kiện quá trình tương ứng thực sự được giữ không đổi."
+      ],
+      "socratic_prompts": {
+        "t1_orientation": "Lượng khí có được giữ cố định không, và trong quá trình đang xét đại lượng nào không đổi: nhiệt độ, áp suất hay thể tích?",
+        "t4_generalize": "Em hãy tự phân biệt ba đẳng quá trình bằng đại lượng không đổi và hệ thức tỉ lệ tương ứng, đồng thời nêu vì sao phải dùng Kelvin."
+      }
+    },
+    {
+      "id": "GAS12_N2",
+      "chapter": "GAS",
+      "title": "Phương trình trạng thái khí lí tưởng",
+      "level": "core",
+      "prerequisites": [
+        "GAS12_N1"
+      ],
+      "misconceptions": [
+        {
+          "code": "ERR_GAS12_02_A",
+          "category": "CONDITION_UNIT_SIGN",
+          "symptom": "Thay trực tiếp nhiệt độ Celsius vào pV = nRT hoặc vào tỉ lệ pV/T, làm sai tỉ lệ trạng thái.",
+          "keywords": [
+            "°C",
+            "K",
+            "nRT",
+            "pV/T",
+            "nhiệt độ tuyệt đối"
+          ],
+          "socratic_hint_t2": "Trong phương trình có nhiệt độ tuyệt đối, mốc 0 có ý nghĩa vật lí gì? Số đo Celsius có thỏa điều kiện đó không?",
+          "remedial_prompt": "Luyện riêng thao tác đổi một nhiệt độ Celsius bất kỳ sang Kelvin trước khi thay vào công thức."
+        },
+        {
+          "code": "ERR_GAS12_02_B",
+          "category": "CONDITION_UNIT_SIGN",
+          "symptom": "Dùng lít, kPa hoặc gram với hằng số R và các đại lượng SI mà không quy đổi đồng bộ.",
+          "keywords": [
+            "Pa",
+            "m³",
+            "L",
+            "kPa",
+            "mol",
+            "R"
+          ],
+          "socratic_hint_t2": "Các đơn vị p, V, n và R em chọn có tạo thành một hệ đơn vị nhất quán không? Kết quả pV có đơn vị năng lượng nào?",
+          "remedial_prompt": "Tạo bảng đổi đơn vị riêng cho áp suất, thể tích, khối lượng mol và số mol; chỉ thay số sau khi tất cả đã thống nhất."
+        },
+        {
+          "code": "ERR_GAS12_02_C",
+          "category": "MATH_TRANSFORM",
+          "symptom": "Dùng pV = nRT cho hai trạng thái nhưng quên rằng n không đổi, hoặc rút gọn n khi khí bị rò rỉ/bơm thêm.",
+          "keywords": [
+            "n không đổi",
+            "rò rỉ",
+            "p₁V₁/T₁",
+            "p₂V₂/T₂",
+            "số mol"
+          ],
+          "socratic_hint_t2": "Hai trạng thái có cùng lượng khí không? Nếu số mol thay đổi, bước rút gọn n ở hai vế có còn hợp lệ không?",
+          "remedial_prompt": "Trước khi viết tỉ lệ hai trạng thái, hãy xác định bằng lời hệ có kín hay không và lượng khí có được bảo toàn không."
+        }
+      ],
+      "difficulty_weight": 1.0,
+      "core_concepts_and_conditions": [
+        "Phương trình trạng thái khí lí tưởng: pV = nRT = Nk_B T, với n là số mol và N là số phân tử.",
+        "Dạng kết hợp pV/T = hằng số chỉ dùng khi lượng khí không đổi; giữa hai trạng thái có thể lập p₁V₁/T₁ = p₂V₂/T₂.",
+        "Trong SI: p tính bằng Pa, V bằng m³, T bằng K, n bằng mol; R có đơn vị J/(mol·K), k_B có đơn vị J/K.",
+        "Nhiệt độ trong phương trình là nhiệt độ tuyệt đối Kelvin, không phải số đo Celsius.",
+        "Mô hình khí lí tưởng là gần đúng phù hợp khi có thể bỏ qua thể tích riêng và tương tác phân tử ngoài va chạm."
+      ],
+      "socratic_prompts": {
+        "t1_orientation": "Đề cho trạng thái khí nào, lượng khí có thay đổi không, và các đại lượng p, V, T đang ở đơn vị nào?",
+        "t4_generalize": "Em hãy giải thích ý nghĩa từng đại lượng trong pV = nRT, nêu bộ đơn vị SI nhất quán và điều kiện để dùng dạng kết hợp giữa hai trạng thái."
+      }
+    },
+    {
+      "id": "GAS12_N3",
+      "chapter": "GAS",
+      "title": "Áp suất chất khí theo thuyết động học phân tử",
+      "level": "application",
+      "prerequisites": [
+        "GAS12_N1",
+        "GAS12_N2"
+      ],
+      "misconceptions": [
+        {
+          "code": "ERR_GAS12_03_A",
+          "category": "CONCEPT_GAP",
+          "symptom": "Nhầm mật độ phân tử N/V với khối lượng riêng ρ, hoặc dùng trực tiếp N/V như thể có đơn vị kg/m³.",
+          "keywords": [
+            "N/V",
+            "ρ",
+            "mật độ phân tử",
+            "khối lượng riêng"
+          ],
+          "socratic_hint_t2": "N/V đếm số hạt trên một đơn vị thể tích, còn ρ đo khối lượng trên một đơn vị thể tích; đại lượng nào cần nhân thêm khối lượng một phân tử?",
+          "remedial_prompt": "Hãy ghi tên, ý nghĩa và đơn vị của N, V, m, N/V và ρ thành một bảng nhỏ."
+        },
+        {
+          "code": "ERR_GAS12_03_B",
+          "category": "MATH_TRANSFORM",
+          "symptom": "Bỏ hệ số 1/3 hoặc 2/3, hoặc dùng bình phương tốc độ trung bình thay cho trung bình bình phương tốc độ.",
+          "keywords": [
+            "1/3",
+            "2/3",
+            "overline(v²)",
+            "v_rms",
+            "bình phương"
+          ],
+          "socratic_hint_t2": "Biểu thức xuất phát từ các thành phần chuyển động theo ba phương như thế nào? Em đang có bình phương của tốc độ hay bình phương của tốc độ trung bình?",
+          "remedial_prompt": "Ôn sự khác nhau giữa v² trung bình và (v trung bình)²; sau đó đối chiếu đúng dạng đại lượng xuất hiện trong công thức."
+        },
+        {
+          "code": "ERR_GAS12_03_C",
+          "category": "CONDITION_UNIT_SIGN",
+          "symptom": "Dùng tốc độ theo km/h hoặc thể tích không phải m³, khiến thứ nguyên áp suất không còn là Pa.",
+          "keywords": [
+            "km/h",
+            "m/s",
+            "m³",
+            "Pa",
+            "SI"
+          ],
+          "socratic_hint_t2": "Để biểu thức có thứ nguyên kg/(m·s²), tốc độ và thể tích cần dùng đơn vị SI nào?",
+          "remedial_prompt": "Đổi tốc độ về m/s và thể tích về m³ trước; kiểm tra lại thứ nguyên của từng thừa số mà chưa cần tính giá trị."
+        }
+      ],
+      "difficulty_weight": 1.4,
+      "core_concepts_and_conditions": [
+        "Theo thuyết động học phân tử, p = (1/3)(N/V)m·overline(v²) = (1/3)ρ·overline(v²), với overline(v²) là trung bình bình phương tốc độ phân tử.",
+        "Mật độ phân tử N/V có đơn vị m⁻³; m là khối lượng một phân tử (kg); khối lượng riêng ρ = (N/V)m có đơn vị kg/m³.",
+        "Có thể viết p = (2/3)(N/V)·overline(E_k), trong đó overline(E_k) là động năng tịnh tiến trung bình của một phân tử.",
+        "Tốc độ hiệu dụng v_rms = √overline(v²); không đồng nhất v_rms với độ lớn vận tốc trung bình theo vectơ.",
+        "Các biểu thức thuộc mô hình khí lí tưởng, chuyển động nhiệt hỗn loạn và đẳng hướng; kết quả áp suất có đơn vị Pa."
+      ],
+      "socratic_prompts": {
+        "t1_orientation": "Bài toán đang cho số phân tử, thể tích, khối lượng riêng hay tốc độ phân tử? Em cần nhận diện đại lượng mật độ nào trước khi chọn biểu thức áp suất?",
+        "t4_generalize": "Em hãy diễn giải mối liên hệ giữa áp suất, mật độ phân tử và động năng chuyển động nhiệt trung bình; phân biệt N/V với ρ."
+      }
+    },
+    {
+      "id": "MAG12_N1",
+      "chapter": "MAG",
+      "title": "Từ trường, đường sức từ & Cảm ứng từ",
+      "level": "foundation",
+      "prerequisites": [],
+      "misconceptions": [
+        {
+          "code": "ERR_MAG12_01_A",
+          "category": "CONCEPT_GAP",
+          "symptom": "Vẽ hoặc chấp nhận hai đường sức từ cắt nhau tại một điểm, dẫn đến một điểm có hai hướng B.",
+          "keywords": [
+            "đường sức từ",
+            "cắt nhau",
+            "vectơ B",
+            "phương chiều"
+          ],
+          "socratic_hint_t2": "Nếu hai đường sức cắt nhau, tại giao điểm vectơ B sẽ có bao nhiêu phương tiếp tuyến? Điều đó có phù hợp với tính xác định của vectơ tại một điểm không?",
+          "remedial_prompt": "Nhắc lại ý nghĩa của tiếp tuyến đường sức tại một điểm và thử vẽ các hướng B khác nhau quanh một điểm."
+        },
+        {
+          "code": "ERR_MAG12_01_B",
+          "category": "CONDITION_UNIT_SIGN",
+          "symptom": "Dùng quy tắc nắm tay phải ngược chiều dòng điện hoặc nhầm chiều dòng điện quy ước với chiều chuyển động electron.",
+          "keywords": [
+            "nắm tay phải",
+            "chiều dòng điện",
+            "electron",
+            "dây thẳng"
+          ],
+          "socratic_hint_t2": "Quy tắc nắm tay phải đang quy ước ngón cái chỉ chiều nào: dòng điện quy ước hay chuyển động electron?",
+          "remedial_prompt": "Vẽ mũi tên dòng điện quy ước trước, sau đó mới đặt bàn tay theo quy tắc; không bắt đầu từ chiều electron."
+        },
+        {
+          "code": "ERR_MAG12_01_C",
+          "category": "MATH_TRANSFORM",
+          "symptom": "Nhầm phương/chiều của B với độ lớn B hoặc ghi đơn vị cảm ứng từ là N thay vì T.",
+          "keywords": [
+            "B",
+            "tesla",
+            "T",
+            "vectơ",
+            "độ lớn"
+          ],
+          "socratic_hint_t2": "Đề hỏi hướng của vectơ hay độ lớn của cảm ứng từ? Đơn vị SI của đại lượng B là đơn vị nào?",
+          "remedial_prompt": "Phân biệt ba thành phần khi mô tả B: điểm đặt, phương chiều và độ lớn; ghi riêng đơn vị T."
+        }
+      ],
+      "difficulty_weight": 0.7,
+      "core_concepts_and_conditions": [
+        "Từ trường là môi trường vật chất gây lực từ lên nam châm, dòng điện hoặc điện tích chuyển động; được đặc trưng bằng vectơ cảm ứng từ B.",
+        "Tại một điểm, phương tiếp tuyến của đường sức từ cho phương của B; chiều B là chiều đường sức từ tại điểm đó.",
+        "Các đường sức từ không cắt nhau; chúng là những đường cong khép kín, bên ngoài nam châm có chiều từ cực Bắc sang cực Nam.",
+        "Đơn vị SI của cảm ứng từ là tesla (T); độ lớn B đặc trưng cho tác dụng từ tại điểm xét.",
+        "Quy tắc nắm tay phải xác định chiều đường sức từ quanh dây dẫn thẳng hoặc chiều từ trường của dòng điện trong vòng dây/ống dây theo cách đặt ngón tay phù hợp."
+      ],
+      "socratic_prompts": {
+        "t1_orientation": "Nguồn tạo từ trường là nam châm hay dòng điện? Em cần xác định phương, chiều hay độ lớn của vectơ cảm ứng từ tại điểm nào?",
+        "t4_generalize": "Em hãy mô tả cách đọc chiều của vectơ B từ đường sức từ và cách dùng quy tắc nắm tay phải cho dây dẫn có dòng điện."
+      }
+    },
+    {
+      "id": "MAG12_N2",
+      "chapter": "MAG",
+      "title": "Lực từ tác dụng lên đoạn dây dẫn mang dòng điện",
+      "level": "core",
+      "prerequisites": [
+        "MAG12_N1"
+      ],
+      "misconceptions": [
+        {
+          "code": "ERR_MAG12_02_A",
+          "category": "CONDITION_UNIT_SIGN",
+          "symptom": "Lấy góc giữa dây và pháp tuyến của B hoặc góc bù thay cho góc giữa chiều dòng điện và vectơ B trong sinθ.",
+          "keywords": [
+            "F=BIl sinθ",
+            "góc θ",
+            "dòng điện",
+            "vectơ B",
+            "pháp tuyến"
+          ],
+          "socratic_hint_t2": "Hai hướng tạo góc trong công thức là hướng dòng điện và hướng B hay một hướng với pháp tuyến? Khi dây song song B, kết quả vật lí phải thế nào?",
+          "remedial_prompt": "Vẽ hai mũi tên: một theo chiều dòng điện trên dây, một theo B; đánh dấu góc nhỏ hơn giữa chúng."
+        },
+        {
+          "code": "ERR_MAG12_02_B",
+          "category": "CONCEPT_GAP",
+          "symptom": "Cho rằng dây có dòng điện luôn chịu lực từ khác không, kể cả khi dây song song với từ trường.",
+          "keywords": [
+            "song song",
+            "vuông góc",
+            "sinθ",
+            "F=0",
+            "lực từ"
+          ],
+          "socratic_hint_t2": "Khi chiều dòng điện song song với B thì sin của góc giữa hai vectơ biểu thị điều gì? Lực từ có còn tác dụng theo phương nào không?",
+          "remedial_prompt": "So sánh hai hình đơn giản: dây song song B và dây vuông góc B; dự đoán trường hợp nào lực bằng không và trường hợp nào lớn nhất."
+        },
+        {
+          "code": "ERR_MAG12_02_C",
+          "category": "MATH_TRANSFORM",
+          "symptom": "Không đổi l sang mét hoặc thay nhầm độ dài toàn dây thay vì chiều dài đoạn dây nằm trong vùng từ trường.",
+          "keywords": [
+            "cm",
+            "m",
+            "đoạn dây",
+            "từ trường đều",
+            "BIl"
+          ],
+          "socratic_hint_t2": "Độ dài nào thực sự nằm trong vùng từ trường đều và đơn vị của l phải là gì để công thức cho N?",
+          "remedial_prompt": "Khoanh đúng đoạn dây nằm trong từ trường, đổi chiều dài đó sang mét rồi ghi các đơn vị trước khi tính."
+        }
+      ],
+      "difficulty_weight": 1.0,
+      "core_concepts_and_conditions": [
+        "Độ lớn lực từ lên đoạn dây thẳng dài l mang dòng I trong từ trường đều: F = BIl·sinθ.",
+        "θ là góc giữa vectơ cảm ứng từ B và chiều dòng điện (vectơ chiều dài đoạn dây), không phải góc với pháp tuyến của dây.",
+        "Nếu dây song song với B thì lực từ bằng 0; nếu dây vuông góc với B thì lực từ đạt cực đại với cùng B, I, l.",
+        "Chiều lực từ xác định bằng quy tắc bàn tay trái theo chiều dòng điện và chiều từ trường; lực vuông góc với cả dây dẫn và B.",
+        "Đơn vị SI: F (N), B (T), I (A), l (m); công thức áp dụng cho đoạn dây thẳng trong từ trường đều."
+      ],
+      "socratic_prompts": {
+        "t1_orientation": "Đoạn dây có dòng điện đặt trong từ trường đều như thế nào? Dữ kiện cho biết B, I, chiều dài hữu hiệu và góc giữa hai hướng nào?",
+        "t4_generalize": "Em hãy tự nêu công thức lực từ lên đoạn dây, định nghĩa đúng góc θ và kiểm tra hai trường hợp song song/vuông góc."
+      }
+    },
+    {
+      "id": "MAG12_N3",
+      "chapter": "MAG",
+      "title": "Lực Lorentz",
+      "level": "application",
+      "prerequisites": [
+        "MAG12_N1",
+        "MAG12_N2"
+      ],
+      "misconceptions": [
+        {
+          "code": "ERR_MAG12_03_A",
+          "category": "CONDITION_UNIT_SIGN",
+          "symptom": "Xác định chiều lực lên electron giống hệt chiều lực lên điện tích dương, không đảo chiều khi q âm.",
+          "keywords": [
+            "electron",
+            "q<0",
+            "q>0",
+            "v×B",
+            "chiều lực"
+          ],
+          "socratic_hint_t2": "Quy tắc tích có hướng trước hết cho chiều lực của điện tích dương; dấu của q âm làm vectơ lực đổi chiều ra sao?",
+          "remedial_prompt": "Chỉ thực hành hai bước: tìm chiều v×B như với điện tích dương, sau đó xét dấu q để quyết định có đảo chiều hay không."
+        },
+        {
+          "code": "ERR_MAG12_03_B",
+          "category": "CONCEPT_GAP",
+          "symptom": "Cho rằng lực Lorentz từ luôn làm tăng tốc độ hoặc sinh công vì nó làm hạt đổi hướng.",
+          "keywords": [
+            "lực Lorentz",
+            "vuông góc",
+            "công",
+            "tốc độ",
+            "động năng"
+          ],
+          "socratic_hint_t2": "Nếu lực luôn vuông góc với vận tốc tức thời, thành phần lực theo hướng chuyển động có bằng không không? Nó làm đổi độ lớn hay hướng của vận tốc?",
+          "remedial_prompt": "Phân biệt độ lớn vận tốc và hướng vận tốc; dùng hình vectơ để nhận diện lực vuông góc với chuyển động."
+        },
+        {
+          "code": "ERR_MAG12_03_C",
+          "category": "MATH_TRANSFORM",
+          "symptom": "Dùng v thay cho |v| nhưng hiểu sinθ theo góc không đúng, hoặc quên giá trị tuyệt đối của q khi tính độ lớn F.",
+          "keywords": [
+            "|q|",
+            "sinθ",
+            "v",
+            "góc giữa v và B",
+            "N"
+          ],
+          "socratic_hint_t2": "Đề hỏi độ lớn lực hay vectơ lực? Khi tính độ lớn, điện tích âm có làm độ lớn âm không?",
+          "remedial_prompt": "Tách công việc thành hai phần: tính độ lớn bằng các độ lớn không âm, rồi xác định chiều bằng dấu điện tích và quy tắc vectơ."
+        }
+      ],
+      "difficulty_weight": 1.35,
+      "core_concepts_and_conditions": [
+        "Độ lớn lực Lorentz từ tác dụng lên điện tích q chuyển động với tốc độ v trong từ trường đều: F = |q|vB·sinθ.",
+        "θ là góc giữa vectơ vận tốc v và vectơ cảm ứng từ B; q có đơn vị coulomb (C), v (m/s), B (T), F (N).",
+        "Với điện tích dương, chiều lực theo quy tắc tích có hướng v×B; với điện tích âm, chiều lực ngược lại.",
+        "Lực Lorentz từ vuông góc với vận tốc tức thời nên không sinh công; nếu chỉ có lực từ, tốc độ và động năng của hạt không đổi.",
+        "Khi v vuông góc B trong từ trường đều, hạt chuyển động tròn đều; khi v có thành phần song song B, quỹ đạo có thể là đường xoắn ốc."
+      ],
+      "socratic_prompts": {
+        "t1_orientation": "Hạt mang điện có dấu gì, đang chuyển động theo hướng nào so với B, và bài yêu cầu độ lớn hay chiều lực Lorentz?",
+        "t4_generalize": "Em hãy tổng kết cách xác định độ lớn và chiều lực Lorentz, đồng thời giải thích vì sao lực từ có thể đổi hướng chuyển động mà không đổi tốc độ."
+      }
+    },
+    {
+      "id": "MAG12_N4",
+      "chapter": "MAG",
+      "title": "Từ thông & Hiện tượng cảm ứng điện từ",
+      "level": "core",
+      "prerequisites": [
+        "MAG12_N1"
+      ],
+      "misconceptions": [
+        {
+          "code": "ERR_MAG12_04_A",
+          "category": "CONDITION_UNIT_SIGN",
+          "symptom": "Đo góc giữa B và mặt phẳng khung rồi thế trực tiếp vào cosα, thay vì đo với pháp tuyến.",
+          "keywords": [
+            "Φ=BS cosα",
+            "pháp tuyến",
+            "mặt phẳng khung",
+            "góc α"
+          ],
+          "socratic_hint_t2": "Trong biểu thức, α là góc với mặt phẳng hay với vectơ pháp tuyến? Hãy xét trường hợp mặt khung vuông góc với B để kiểm tra cách chọn góc.",
+          "remedial_prompt": "Vẽ mặt khung và dựng pháp tuyến vuông góc với mặt; sau đó đánh dấu góc giữa B và pháp tuyến."
+        },
+        {
+          "code": "ERR_MAG12_04_B",
+          "category": "CONCEPT_GAP",
+          "symptom": "Cho rằng cứ có B xuyên qua khung thì chắc chắn có dòng điện cảm ứng, không xét sự biến thiên của từ thông.",
+          "keywords": [
+            "từ thông",
+            "biến thiên",
+            "cảm ứng điện từ",
+            "khung dây"
+          ],
+          "socratic_hint_t2": "Nếu B, diện tích và hướng khung đều không đổi thì từ thông có thay đổi không? Điều kiện cốt lõi để xuất hiện cảm ứng điện từ là gì?",
+          "remedial_prompt": "So sánh hai tình huống: từ thông giữ nguyên và từ thông thay đổi; chỉ ra đại lượng nào phải biến thiên theo thời gian."
+        },
+        {
+          "code": "ERR_MAG12_04_C",
+          "category": "MATH_TRANSFORM",
+          "symptom": "Quên đổi diện tích sang m² hoặc nhân số vòng N hai lần khi đã dùng từ thông móc vòng.",
+          "keywords": [
+            "cm²",
+            "m²",
+            "Wb",
+            "N vòng",
+            "NΦ"
+          ],
+          "socratic_hint_t2": "Đơn vị Wb đòi hỏi diện tích theo m²; đề đang hỏi từ thông qua một vòng hay từ thông móc vòng của cả cuộn?",
+          "remedial_prompt": "Ghi rõ đại lượng đích là Φ hay NΦ, đổi S sang m² và chỉ đưa hệ số số vòng vào đúng một lần."
+        }
+      ],
+      "difficulty_weight": 1.0,
+      "core_concepts_and_conditions": [
+        "Từ thông qua một diện tích phẳng trong từ trường đều: Φ = BS·cosα, với α là góc giữa B và vectơ pháp tuyến của mặt diện tích.",
+        "Từ thông có đơn vị weber (Wb); B tính bằng tesla (T), S bằng m²; 1 Wb = 1 T·m².",
+        "Nếu mặt phẳng khung vuông góc với B thì pháp tuyến song song B và từ thông có độ lớn cực đại; nếu mặt phẳng song song B thì từ thông bằng 0.",
+        "Với cuộn dây N vòng giống nhau, từ thông móc vòng thường xét là NΦ khi các vòng có cùng từ thông.",
+        "Hiện tượng cảm ứng điện từ xuất hiện khi từ thông qua mạch kín biến thiên; chỉ có từ trường nhưng từ thông không đổi thì chưa đủ điều kiện."
+      ],
+      "socratic_prompts": {
+        "t1_orientation": "Diện tích khung, hướng của B và hướng pháp tuyến khung được cho như thế nào? Đại lượng cần tìm là từ thông hay suất điện động cảm ứng?",
+        "t4_generalize": "Em hãy giải thích góc trong công thức từ thông được đo với pháp tuyến, rồi tự nêu hai tư thế đặc biệt cho từ thông cực đại và bằng không."
+      }
+    },
+    {
+      "id": "MAG12_N5",
+      "chapter": "MAG",
+      "title": "Định luật Lenz & Định luật Faraday",
+      "level": "application",
+      "prerequisites": [
+        "MAG12_N4"
+      ],
+      "misconceptions": [
+        {
+          "code": "ERR_MAG12_05_A",
+          "category": "CONCEPT_GAP",
+          "symptom": "Hiểu định luật Lenz là từ trường cảm ứng luôn chống lại từ trường ngoài, thay vì chống lại sự biến thiên từ thông.",
+          "keywords": [
+            "Lenz",
+            "từ thông tăng",
+            "từ thông giảm",
+            "từ trường cảm ứng"
+          ],
+          "socratic_hint_t2": "Nếu từ thông ngoài đang giảm, việc chống lại sự giảm có đòi hỏi từ trường cảm ứng cùng chiều hay ngược chiều từ trường ngoài?",
+          "remedial_prompt": "Hãy tách hai trường hợp: từ thông tăng và từ thông giảm; với mỗi trường hợp chỉ mô tả xu hướng chống lại sự thay đổi."
+        },
+        {
+          "code": "ERR_MAG12_05_B",
+          "category": "CONDITION_UNIT_SIGN",
+          "symptom": "Bỏ dấu trừ trong định luật Faraday khi cần xét chiều, hoặc kết luận chiều dòng điện chỉ từ dấu của ΔB mà không xét hướng pháp tuyến.",
+          "keywords": [
+            "e=−NΔΦ/Δt",
+            "dấu trừ",
+            "pháp tuyến",
+            "chiều dòng điện"
+          ],
+          "socratic_hint_t2": "Chiều dương của từ thông được xác định theo pháp tuyến đã chọn như thế nào? Dấu âm trong định luật đang mã hóa quy tắc vật lí nào?",
+          "remedial_prompt": "Vẽ pháp tuyến quy ước và chiều dương quanh mạch trước; sau đó xác định dấu biến thiên từ thông theo quy ước đó."
+        },
+        {
+          "code": "ERR_MAG12_05_C",
+          "category": "MATH_TRANSFORM",
+          "symptom": "Dùng ΔΦ thay cho độ lớn |ΔΦ| khi chỉ hỏi độ lớn suất điện động, hoặc quên chia cho khoảng thời gian.",
+          "keywords": [
+            "|ΔΦ|",
+            "Δt",
+            "V",
+            "N vòng",
+            "Faraday"
+          ],
+          "socratic_hint_t2": "Đề hỏi giá trị đại số hay độ lớn? Đại lượng “tốc độ biến thiên” phải so sánh độ thay đổi từ thông với khoảng thời gian nào?",
+          "remedial_prompt": "Viết riêng tử số là độ biến thiên từ thông và mẫu số là khoảng thời gian; xác định có cần dấu hay chỉ cần độ lớn."
+        }
+      ],
+      "difficulty_weight": 1.35,
+      "core_concepts_and_conditions": [
+        "Định luật Faraday cho cuộn N vòng: suất điện động cảm ứng e_c = −N·ΔΦ/Δt trong trường hợp xét tốc độ biến thiên trung bình; độ lớn là N·|ΔΦ|/Δt.",
+        "Dấu trừ thể hiện định luật Lenz: dòng điện cảm ứng có chiều sao cho từ trường do nó tạo ra chống lại sự biến thiên từ thông gây ra nó.",
+        "Cần phân tích từ thông đang tăng hay giảm trước khi xác định chiều từ trường cảm ứng; không phải lúc nào từ trường cảm ứng cũng ngược chiều từ trường ngoài.",
+        "Suất điện động cảm ứng có đơn vị volt (V); nếu mạch kín có điện trở thì dòng điện cảm ứng có chiều theo suất điện động cảm ứng.",
+        "Có thể làm từ thông biến thiên bằng cách thay đổi B, diện tích mạch hoặc góc giữa B và pháp tuyến của mạch."
+      ],
+      "socratic_prompts": {
+        "t1_orientation": "Từ thông qua mạch đang tăng hay giảm, do B, diện tích hay góc thay đổi? Bài yêu cầu độ lớn suất điện động hay chiều dòng điện cảm ứng?",
+        "t4_generalize": "Em hãy tự diễn đạt định luật Lenz bằng cụm “chống lại sự biến thiên”, rồi mô tả các bước từ biến thiên từ thông đến chiều dòng điện."
+      }
+    },
+    {
+      "id": "MAG12_N6",
+      "chapter": "MAG",
+      "title": "Dòng điện xoay chiều, máy phát điện & truyền tải điện năng",
+      "level": "application",
+      "prerequisites": [
+        "MAG12_N4",
+        "MAG12_N5"
+      ],
+      "misconceptions": [
+        {
+          "code": "ERR_MAG12_06_A",
+          "category": "MATH_TRANSFORM",
+          "symptom": "Đồng nhất I₀, U₀ với I, U hiệu dụng hoặc áp dụng hệ thức hiệu dụng của dòng hình sin cho một dạng sóng không phải hình sin.",
+          "keywords": [
+            "I₀",
+            "U₀",
+            "I hiệu dụng",
+            "U hiệu dụng",
+            "√2"
+          ],
+          "socratic_hint_t2": "Đề cho biên độ hay giá trị hiệu dụng? Quan hệ chia √2 dựa trên dạng biến thiên nào của dòng/áp?",
+          "remedial_prompt": "Đánh dấu rõ từng ký hiệu cực đại và hiệu dụng trong đề; sau đó nhắc lại điều kiện dạng hình sin trước khi chuyển đổi."
+        },
+        {
+          "code": "ERR_MAG12_06_B",
+          "category": "CONCEPT_GAP",
+          "symptom": "Cho rằng máy phát điện tạo ra dòng xoay chiều mà không cần từ thông biến thiên, hoặc nhầm máy phát với động cơ điện.",
+          "keywords": [
+            "máy phát điện",
+            "cảm ứng điện từ",
+            "từ thông",
+            "cơ năng",
+            "điện năng"
+          ],
+          "socratic_hint_t2": "Trong cuộn dây máy phát, đại lượng nào cần biến thiên để xuất hiện suất điện động cảm ứng? Năng lượng đầu vào được chuyển hóa từ dạng nào?",
+          "remedial_prompt": "Vẽ sơ đồ năng lượng đầu vào và đầu ra của máy phát; ghi riêng vai trò của chuyển động tương đối giữa cuộn dây và từ trường."
+        },
+        {
+          "code": "ERR_MAG12_06_C",
+          "category": "CONDITION_UNIT_SIGN",
+          "symptom": "Dùng ΔP = U²/R thay cho hao phí trên đường dây, hoặc dùng điện áp tải thay vì xét dòng điện chạy qua điện trở đường dây.",
+          "keywords": [
+            "ΔP=I²R",
+            "đường dây",
+            "điện trở R",
+            "U truyền tải",
+            "hao phí"
+          ],
+          "socratic_hint_t2": "Điện trở R trong công thức hao phí thuộc bộ phận nào? Dòng I nào chạy qua điện trở đó và quan hệ giữa công suất truyền tải với U, I là gì?",
+          "remedial_prompt": "Phân biệt điện trở tải với điện trở đường dây; xác định dòng điện trên đường dây trước khi chọn công thức tỏa nhiệt."
+        }
+      ],
+      "difficulty_weight": 1.4,
+      "core_concepts_and_conditions": [
+        "Dòng điện xoay chiều hình sin có thể biểu diễn i = I₀cos(ωt + φ); I₀ là cường độ cực đại, ω là tần số góc (rad/s), φ là pha ban đầu.",
+        "Với dòng/điện áp hình sin: I = I₀/√2 và U = U₀/√2; I, U là giá trị hiệu dụng, dùng trong các biểu thức công suất và thông số điện dân dụng.",
+        "Chu kì T = 2π/ω và tần số f = 1/T = ω/(2π); đơn vị f là hertz (Hz).",
+        "Máy phát điện xoay chiều hoạt động dựa trên hiện tượng cảm ứng điện từ, biến cơ năng thành điện năng thông qua từ thông biến thiên trong cuộn dây.",
+        "Công suất tiêu thụ trung bình của mạch xoay chiều P = UIcosφ; với tải thuần trở, cosφ = 1 và P = UI = I²R = U²/R.",
+        "Công suất hao phí trên đường dây do tỏa nhiệt: ΔP = I²R; với công suất truyền tải và hệ số công suất không đổi, tăng điện áp truyền tải giúp giảm dòng điện và hao phí."
+      ],
+      "socratic_prompts": {
+        "t1_orientation": "Đề đang cho giá trị cực đại hay hiệu dụng, yêu cầu đại lượng tức thời hay công suất trung bình, và hệ thống đang xét là máy phát hay đường dây truyền tải?",
+        "t4_generalize": "Em hãy tự tổng kết quan hệ giữa giá trị cực đại và hiệu dụng, vai trò cảm ứng điện từ trong máy phát, và vì sao truyền tải ở điện áp cao làm giảm hao phí."
+      }
+    },
+    {
+      "id": "NUC12_N1",
+      "chapter": "NUC",
+      "title": "Cấu trúc hạt nhân & Độ hụt khối",
+      "level": "foundation",
+      "prerequisites": [],
+      "misconceptions": [
+        {
+          "code": "ERR_NUC12_01_A",
+          "category": "CONCEPT_GAP",
+          "symptom": "Lấy số neutron bằng A hoặc coi A là số proton, không phân biệt số khối với số hiệu nguyên tử.",
+          "keywords": [
+            "A",
+            "Z",
+            "N=A−Z",
+            "proton",
+            "neutron"
+          ],
+          "socratic_hint_t2": "Trong kí hiệu ^A_ZX, chỉ số nào đếm proton và chỉ số nào đếm toàn bộ nucleon? Số neutron còn thiếu được suy ra thế nào?",
+          "remedial_prompt": "Đọc riêng hai chỉ số A và Z trong kí hiệu hạt nhân, rồi diễn đạt bằng lời chúng đếm loại hạt nào."
+        },
+        {
+          "code": "ERR_NUC12_01_B",
+          "category": "CONCEPT_GAP",
+          "symptom": "Cho rằng khối lượng hạt nhân bằng đúng tổng khối lượng proton và neutron tự do, bỏ qua độ hụt khối.",
+          "keywords": [
+            "độ hụt khối",
+            "m_p",
+            "m_n",
+            "m_hạt nhân",
+            "nucleon"
+          ],
+          "socratic_hint_t2": "So sánh trạng thái các nucleon tự do với trạng thái liên kết trong hạt nhân: khối lượng hệ liên kết có thể khác tổng khối lượng thành phần tự do không?",
+          "remedial_prompt": "Hãy viết bằng lời hai khối lượng cần so sánh: tổng khối lượng nucleon tự do và khối lượng hạt nhân đã liên kết."
+        },
+        {
+          "code": "ERR_NUC12_01_C",
+          "category": "CONDITION_UNIT_SIGN",
+          "symptom": "Trộn khối lượng nguyên tử với khối lượng hạt nhân trong biểu thức độ hụt khối mà không xử lí khối lượng electron.",
+          "keywords": [
+            "khối lượng nguyên tử",
+            "khối lượng hạt nhân",
+            "electron",
+            "u",
+            "Δm"
+          ],
+          "socratic_hint_t2": "Các số liệu khối lượng trong đề là khối lượng nguyên tử hay hạt nhân? Có cần xét số electron để đảm bảo phép trừ nhất quán không?",
+          "remedial_prompt": "Ghi nhãn từng số liệu là khối lượng nguyên tử hay hạt nhân trước khi đưa vào biểu thức; không trộn hai loại trực tiếp."
+        }
+      ],
+      "difficulty_weight": 0.7,
+      "core_concepts_and_conditions": [
+        "Kí hiệu hạt nhân dạng ^A_ZX: Z là số proton, A là số nucleon, số neutron N = A − Z.",
+        "Hạt nhân gồm proton và neutron (các nucleon); điện tích hạt nhân là +Ze, số khối A là tổng số proton và neutron.",
+        "Khối lượng hạt nhân nhỏ hơn tổng khối lượng các nucleon tự do cấu thành; độ hụt khối Δm = Zm_p + (A−Z)m_n − m_hạt nhân.",
+        "Khi dùng công thức độ hụt khối, các khối lượng thành phần phải cùng loại quy ước (khối lượng hạt nhân với khối lượng hạt nhân, hoặc xử lí nhất quán khi dùng khối lượng nguyên tử).",
+        "Đơn vị khối lượng có thể là kg hoặc u; phải thống nhất trước khi chuyển sang năng lượng liên kết."
+      ],
+      "socratic_prompts": {
+        "t1_orientation": "Từ kí hiệu hạt nhân, em đọc được số khối A và số proton Z như thế nào? Bài yêu cầu số neutron, thành phần hạt hay độ hụt khối?",
+        "t4_generalize": "Em hãy diễn giải ý nghĩa A, Z và N trong kí hiệu hạt nhân, rồi giải thích vì sao khối lượng hạt nhân không bằng tổng khối lượng nucleon tự do."
+      }
+    },
+    {
+      "id": "NUC12_N2",
+      "chapter": "NUC",
+      "title": "Năng lượng liên kết & Năng lượng liên kết riêng",
+      "level": "core",
+      "prerequisites": [
+        "NUC12_N1"
+      ],
+      "misconceptions": [
+        {
+          "code": "ERR_NUC12_02_A",
+          "category": "CONCEPT_GAP",
+          "symptom": "So sánh độ bền vững của hai hạt nhân có A khác nhau bằng E_lk toàn phần, không chia cho số nucleon.",
+          "keywords": [
+            "E_lk",
+            "E_lk/A",
+            "năng lượng liên kết riêng",
+            "độ bền vững"
+          ],
+          "socratic_hint_t2": "Một hạt nhân lớn có thể có E_lk tổng lớn chỉ vì có nhiều nucleon hơn; đại lượng trung bình trên mỗi nucleon nào phù hợp hơn để so sánh?",
+          "remedial_prompt": "Xác định A của mỗi hạt nhân và phân biệt rõ năng lượng toàn phần với năng lượng trung bình trên một nucleon."
+        },
+        {
+          "code": "ERR_NUC12_02_B",
+          "category": "CONDITION_UNIT_SIGN",
+          "symptom": "Dùng 931,5 như hệ số trực tiếp cho khối lượng tính bằng kg hoặc không ghi rõ chuyển đổi u·c² sang MeV.",
+          "keywords": [
+            "u",
+            "kg",
+            "931,5",
+            "MeV",
+            "c²"
+          ],
+          "socratic_hint_t2": "Hệ số quy đổi 931,5 gắn với đơn vị khối lượng nào? Nếu Δm đã đổi sang kg, đơn vị năng lượng nhận được theo công thức là gì?",
+          "remedial_prompt": "Kiểm tra đơn vị của Δm trước khi nhân c²; chọn một hệ nhất quán kg-J hoặc u-MeV."
+        },
+        {
+          "code": "ERR_NUC12_02_C",
+          "category": "MATH_TRANSFORM",
+          "symptom": "Chia E_lk cho Z hoặc số neutron thay vì số khối A, hoặc chia hai lần khi dữ kiện đã cho năng lượng liên kết riêng.",
+          "keywords": [
+            "A",
+            "Z",
+            "E_lk/A",
+            "nucleon",
+            "MeV/nucleon"
+          ],
+          "socratic_hint_t2": "Năng lượng liên kết riêng được tính trung bình trên tổng số nucleon hay chỉ proton? Đề đã cho đại lượng riêng hay toàn phần?",
+          "remedial_prompt": "Đọc lại định nghĩa A là tổng nucleon; gạch chân đại lượng đề cho trước khi quyết định có cần chia cho A hay không."
+        }
+      ],
+      "difficulty_weight": 1.0,
+      "core_concepts_and_conditions": [
+        "Độ hụt khối liên hệ với năng lượng liên kết qua E_lk = Δm·c²; năng lượng liên kết là năng lượng cần cung cấp để tách hạt nhân thành các nucleon tự do.",
+        "Năng lượng liên kết riêng ε = E_lk/A là năng lượng liên kết trung bình trên mỗi nucleon; đơn vị thường dùng là MeV/nucleon.",
+        "Khi so sánh độ bền vững của các hạt nhân khác số khối, thường xét năng lượng liên kết riêng; giá trị lớn hơn thường biểu thị liên kết trung bình bền chặt hơn.",
+        "Nếu Δm tính bằng u, có thể dùng quy đổi gần đúng 1 u·c² ≈ 931,5 MeV; nếu dùng kg thì năng lượng thu được theo J.",
+        "Phải phân biệt năng lượng liên kết toàn phần (MeV) với năng lượng liên kết riêng (MeV/nucleon)."
+      ],
+      "socratic_prompts": {
+        "t1_orientation": "Bài yêu cầu năng lượng liên kết toàn phần hay năng lượng liên kết riêng? Độ hụt khối đang được cho theo u hay kg?",
+        "t4_generalize": "Em hãy giải thích vì sao khi so sánh độ bền vững của hai hạt nhân khác số nucleon, cần xét năng lượng liên kết riêng thay vì chỉ nhìn năng lượng liên kết toàn phần."
+      }
+    },
+    {
+      "id": "NUC12_N3",
+      "chapter": "NUC",
+      "title": "Phản ứng hạt nhân & Các định luật bảo toàn",
+      "level": "application",
+      "prerequisites": [
+        "NUC12_N1",
+        "NUC12_N2"
+      ],
+      "misconceptions": [
+        {
+          "code": "ERR_NUC12_03_A",
+          "category": "CONCEPT_GAP",
+          "symptom": "Áp dụng bảo toàn khối lượng nghỉ như trong phản ứng hóa học và yêu cầu tổng khối lượng nghỉ hai vế luôn bằng nhau.",
+          "keywords": [
+            "bảo toàn khối lượng",
+            "khối lượng nghỉ",
+            "E=mc²",
+            "Q phản ứng"
+          ],
+          "socratic_hint_t2": "Trong phản ứng hạt nhân, phần chênh lệch khối lượng nghỉ liên hệ với dạng năng lượng nào? Đại lượng tổng quát được bảo toàn là gì?",
+          "remedial_prompt": "Phân biệt bằng lời “khối lượng nghỉ” với “năng lượng toàn phần”; nhắc lại mối liên hệ giữa chúng trước khi lập phương trình."
+        },
+        {
+          "code": "ERR_NUC12_03_B",
+          "category": "CONDITION_UNIT_SIGN",
+          "symptom": "Cân bằng số khối A nhưng quên cân bằng điện tích Z, hoặc cho rằng bảo toàn A tự động kéo theo bảo toàn Z.",
+          "keywords": [
+            "bảo toàn A",
+            "bảo toàn Z",
+            "điện tích",
+            "số proton",
+            "phương trình hạt nhân"
+          ],
+          "socratic_hint_t2": "Hai định luật bảo toàn này kiểm tra hai thuộc tính nào khác nhau của hạt nhân? Em đã cộng riêng các chỉ số trên và dưới ở hai vế chưa?",
+          "remedial_prompt": "Lập hai dòng kiểm tra tách biệt: tổng A hai vế và tổng Z hai vế; chưa xét năng lượng ở bước này."
+        },
+        {
+          "code": "ERR_NUC12_03_C",
+          "category": "MATH_TRANSFORM",
+          "symptom": "Đảo thứ tự khối lượng trong Q = (m_trước − m_sau)c², khiến nhầm dấu tỏa/thu năng lượng.",
+          "keywords": [
+            "Q",
+            "m_trước",
+            "m_sau",
+            "tỏa năng lượng",
+            "thu năng lượng"
+          ],
+          "socratic_hint_t2": "Với quy ước Q đã nêu, khi khối lượng nghỉ trước phản ứng lớn hơn sau phản ứng thì dấu của Q phải biểu thị điều gì?",
+          "remedial_prompt": "Ghi rõ tổng khối lượng trước và sau phản ứng, sau đó kiểm tra dấu của hiệu theo định nghĩa Q trước khi diễn giải."
+        }
+      ],
+      "difficulty_weight": 1.4,
+      "core_concepts_and_conditions": [
+        "Trong phương trình phản ứng hạt nhân, tổng số khối A và tổng điện tích Z được bảo toàn ở hai vế.",
+        "Khối lượng nghỉ không nhất thiết được bảo toàn riêng; năng lượng toàn phần được bảo toàn, bao gồm năng lượng nghỉ E = mc² và các dạng năng lượng khác.",
+        "Năng lượng phản ứng Q = (m_trước − m_sau)c² khi m_trước và m_sau là tổng khối lượng nghỉ các hạt tương ứng, tính nhất quán trong cùng hệ đơn vị.",
+        "Q > 0 biểu thị phản ứng tỏa năng lượng; Q < 0 biểu thị phản ứng thu năng lượng theo quy ước trên.",
+        "Khi hoàn thiện phương trình hạt nhân, cần cân bằng riêng tổng A và tổng Z; sau đó mới xét năng lượng và các định luật bảo toàn khác."
+      ],
+      "socratic_prompts": {
+        "t1_orientation": "Các hạt tham gia và sản phẩm đã được ghi dưới dạng kí hiệu hạt nhân nào? Em cần cân bằng số khối, điện tích hay xác định năng lượng phản ứng?",
+        "t4_generalize": "Em hãy phân biệt điều gì được bảo toàn trong phản ứng hạt nhân với khối lượng nghỉ riêng lẻ, và giải thích dấu của Q theo quy ước."
+      }
+    },
+    {
+      "id": "NUC12_N4",
+      "chapter": "NUC",
+      "title": "Hiện tượng phóng xạ",
+      "level": "core",
+      "prerequisites": [
+        "NUC12_N1"
+      ],
+      "misconceptions": [
+        {
+          "code": "ERR_NUC12_04_A",
+          "category": "MATH_TRANSFORM",
+          "symptom": "Lấy N = N₀·2^(−t/T) làm số hạt đã phân rã thay vì số hạt còn lại.",
+          "keywords": [
+            "N còn lại",
+            "N₀",
+            "N₀−N",
+            "phân rã",
+            "2^(−t/T)"
+          ],
+          "socratic_hint_t2": "Biểu thức suy giảm mô tả phần số hạt nào còn tồn tại? Muốn tìm số đã phân rã, em cần so sánh với số ban đầu ra sao?",
+          "remedial_prompt": "Viết riêng hai nhãn: “còn lại” và “đã phân rã”; biểu diễn số đã phân rã bằng hiệu giữa số ban đầu và số còn lại."
+        },
+        {
+          "code": "ERR_NUC12_04_B",
+          "category": "CONDITION_UNIT_SIGN",
+          "symptom": "Dùng t tính bằng phút nhưng T tính bằng giờ trong số mũ, làm sai số chu kì đã trải qua.",
+          "keywords": [
+            "t",
+            "T",
+            "giờ",
+            "phút",
+            "t/T"
+          ],
+          "socratic_hint_t2": "Tỉ số t/T có đơn vị không? Hai thời gian phải được đổi về cùng đơn vị nào trước khi lập tỉ số?",
+          "remedial_prompt": "Đổi cả t và T về cùng một đơn vị thời gian, rồi mới tính t/T."
+        },
+        {
+          "code": "ERR_NUC12_04_C",
+          "category": "CONCEPT_GAP",
+          "symptom": "Nhầm chu kì bán rã với thời gian để toàn bộ mẫu phóng xạ phân rã hoặc cho rằng mọi hạt phân rã đồng thời.",
+          "keywords": [
+            "chu kì bán rã",
+            "một nửa",
+            "ngẫu nhiên",
+            "hạt còn lại"
+          ],
+          "socratic_hint_t2": "Sau mỗi chu kì, quy luật áp dụng lên số hạt còn lại hay luôn lấy một nửa của số ban đầu? Quá trình của từng hạt có dự đoán chính xác được không?",
+          "remedial_prompt": "Diễn đạt chu kì bán rã như một quy luật thống kê cho số lượng rất lớn hạt nhân, không phải đồng hồ đếm ngược của từng hạt."
+        }
+      ],
+      "difficulty_weight": 1.0,
+      "core_concepts_and_conditions": [
+        "Định luật phóng xạ: N = N₀·2^(−t/T) = N₀·e^(−λt), trong đó T là chu kì bán rã và λ = ln2/T.",
+        "Số hạt đã phân rã là ΔN = N₀ − N; N biểu thị số hạt chưa phân rã còn lại tại thời điểm t.",
+        "Hoạt độ phóng xạ A = λN, đơn vị becquerel (Bq); hoạt độ giảm theo cùng quy luật hàm mũ như số hạt chưa phân rã.",
+        "Nếu dùng t/T thì t và T phải cùng đơn vị; trong e^(−λt), λt phải không có thứ nguyên.",
+        "Chu kì bán rã là khoảng thời gian để số hạt chưa phân rã giảm còn một nửa; quá trình phân rã từng hạt mang tính ngẫu nhiên."
+      ],
+      "socratic_prompts": {
+        "t1_orientation": "Đại lượng đề hỏi là số hạt còn lại, số hạt đã phân rã, khối lượng chất hay hoạt độ? Thời gian đã cùng đơn vị với chu kì bán rã chưa?",
+        "t4_generalize": "Em hãy tự giải thích ý nghĩa chu kì bán rã và phân biệt N còn lại, N₀ ban đầu, số hạt đã phân rã và hoạt độ."
+      }
+    },
+    {
+      "id": "NUC12_N5",
+      "chapter": "NUC",
+      "title": "Phản ứng phân hạch & Phản ứng nhiệt hạch",
+      "level": "application",
+      "prerequisites": [
+        "NUC12_N2",
+        "NUC12_N3"
+      ],
+      "misconceptions": [
+        {
+          "code": "ERR_NUC12_05_A",
+          "category": "CONCEPT_GAP",
+          "symptom": "Đảo lẫn phân hạch và nhiệt hạch: mô tả hạt nhân nặng kết hợp hoặc các hạt nhân nhẹ bị tách ra.",
+          "keywords": [
+            "phân hạch",
+            "nhiệt hạch",
+            "hạt nhân nặng",
+            "hạt nhân nhẹ"
+          ],
+          "socratic_hint_t2": "Quá trình đang chia một hạt nhân nặng thành các mảnh hay ghép các hạt nhân nhẹ lại? Tên gọi nào tương ứng với từng kiểu biến đổi?",
+          "remedial_prompt": "Phân loại hai sơ đồ chỉ bằng động từ: “tách” và “kết hợp”, rồi gắn mỗi động từ với loại hạt nhân ban đầu."
+        },
+        {
+          "code": "ERR_NUC12_05_B",
+          "category": "CONDITION_UNIT_SIGN",
+          "symptom": "Cho rằng mọi phản ứng kết hợp đều tự xảy ra ở điều kiện thường hoặc bỏ qua điều kiện nhiệt độ rất cao của nhiệt hạch.",
+          "keywords": [
+            "nhiệt hạch",
+            "nhiệt độ cao",
+            "lực đẩy Coulomb",
+            "hạt nhân nhẹ"
+          ],
+          "socratic_hint_t2": "Các hạt nhân đều mang điện dương; lực tương tác nào cản trở chúng tiến lại gần? Điều kiện nhiệt độ cao hỗ trợ vượt qua rào cản nào?",
+          "remedial_prompt": "Ôn lại lực đẩy tĩnh điện giữa các hạt nhân tích điện cùng dấu và mô tả vai trò của nhiệt độ trong việc tăng khả năng va chạm."
+        },
+        {
+          "code": "ERR_NUC12_05_C",
+          "category": "CONCEPT_GAP",
+          "symptom": "Cho rằng phản ứng dây chuyền là đặc trưng của nhiệt hạch thay vì liên quan đến neutron gây các phân hạch tiếp theo.",
+          "keywords": [
+            "phản ứng dây chuyền",
+            "neutron",
+            "phân hạch",
+            "lò phản ứng"
+          ],
+          "socratic_hint_t2": "Trong quá trình nào neutron sinh ra có thể tiếp tục kích thích các hạt nhân khác phân tách? Hãy lần theo vai trò của neutron ở mỗi bước.",
+          "remedial_prompt": "Vẽ chuỗi nhân quả ngắn: một phản ứng tạo neutron, neutron tương tác với hạt nhân khác, rồi xem loại phản ứng nào được lặp lại."
+        }
+      ],
+      "difficulty_weight": 1.35,
+      "core_concepts_and_conditions": [
+        "Phân hạch là quá trình một hạt nhân nặng tách thành các hạt nhân nhẹ hơn, thường kèm neutron và năng lượng.",
+        "Nhiệt hạch là quá trình các hạt nhân nhẹ kết hợp tạo hạt nhân nặng hơn; cần điều kiện nhiệt độ rất cao để các hạt nhân tiến đủ gần và phản ứng xảy ra.",
+        "Năng lượng có thể được giải phóng khi sản phẩm có năng lượng liên kết riêng lớn hơn so với các hạt nhân ban đầu, xét trên cơ sở nucleon phù hợp.",
+        "Neutron sinh ra trong một số phản ứng phân hạch có thể gây các phân hạch tiếp theo, tạo phản ứng dây chuyền; điều khiển phản ứng dây chuyền là vấn đề quan trọng trong lò phản ứng.",
+        "Phân biệt bản chất hai quá trình theo loại hạt nhân ban đầu và biến đổi cấu trúc, không chỉ dựa vào việc phản ứng có tỏa năng lượng hay không."
+      ],
+      "socratic_prompts": {
+        "t1_orientation": "Các hạt nhân ban đầu là hạt nhân nặng hay nhẹ? Chúng tách ra hay kết hợp, và đề đang hỏi bản chất phản ứng hay cơ chế giải phóng năng lượng?",
+        "t4_generalize": "Em hãy tự so sánh phân hạch và nhiệt hạch theo loại hạt nhân tham gia, sản phẩm, điều kiện và khả năng tạo phản ứng dây chuyền."
+      }
+    }
+  ]
+}

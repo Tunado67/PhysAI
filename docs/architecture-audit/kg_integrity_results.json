@@ -1,0 +1,122 @@
+{
+  "verification_status": "VERIFIED_STATIC_PARSE",
+  "sources": [
+    {
+      "source_path": "app/src/main/assets/knowledge_graph_vatli12.json",
+      "format": "JSON",
+      "runtime_usage": "ACTIVE bundled asset loaded by KnowledgeAssetLoader.loadFromAssets",
+      "loader": "KnowledgeAssetLoader.loadFromAssets / AppContainer.knowledgeAssets",
+      "node_count": 17,
+      "relationship_count": 19,
+      "status": "VERIFIED"
+    },
+    {
+      "source_path": "app/src/main/assets/rag_corpus_vatli12.jsonl",
+      "format": "JSONL",
+      "runtime_usage": "ACTIVE bundled RAG corpus",
+      "loader": "KnowledgeAssetLoader.loadFromAssets -> parseRag",
+      "record_count": 53,
+      "node_references": 17,
+      "status": "VERIFIED"
+    },
+    {
+      "source_path": "app/src/test/resources/rag_eval_v1.jsonl",
+      "format": "JSONL",
+      "runtime_usage": "TEST FIXTURE only",
+      "loader": "RagEvaluationDatasetTest",
+      "node_count": null,
+      "relationship_count": null,
+      "status": "VERIFIED_TEST_ONLY"
+    }
+  ],
+  "node_count": 17,
+  "relationship_count": 19,
+  "chapters": {
+    "THERM": [
+      "TH12_N1",
+      "TH12_N2",
+      "TH12_N3"
+    ],
+    "GAS": [
+      "GAS12_N1",
+      "GAS12_N2",
+      "GAS12_N3"
+    ],
+    "MAG": [
+      "MAG12_N1",
+      "MAG12_N2",
+      "MAG12_N3",
+      "MAG12_N4",
+      "MAG12_N5",
+      "MAG12_N6"
+    ],
+    "NUC": [
+      "NUC12_N1",
+      "NUC12_N2",
+      "NUC12_N3",
+      "NUC12_N4",
+      "NUC12_N5"
+    ]
+  },
+  "node_ids": [
+    "GAS12_N1",
+    "GAS12_N2",
+    "GAS12_N3",
+    "MAG12_N1",
+    "MAG12_N2",
+    "MAG12_N3",
+    "MAG12_N4",
+    "MAG12_N5",
+    "MAG12_N6",
+    "NUC12_N1",
+    "NUC12_N2",
+    "NUC12_N3",
+    "NUC12_N4",
+    "NUC12_N5",
+    "TH12_N1",
+    "TH12_N2",
+    "TH12_N3"
+  ],
+  "missing_required_ids": [
+    "GAS12_N4",
+    "GAS12_N5",
+    "TH12_N4",
+    "TH12_N5"
+  ],
+  "duplicate_ids": [],
+  "unexpected_ids_vs_requested_20": [
+    "MAG12_N6"
+  ],
+  "conflicting_definitions": [],
+  "invalid_relationships": [],
+  "dangling_references": [],
+  "self_references": [],
+  "prerequisite_cycles": [],
+  "rag_node_references": [
+    "GAS12_N1",
+    "GAS12_N2",
+    "GAS12_N3",
+    "MAG12_N1",
+    "MAG12_N2",
+    "MAG12_N3",
+    "MAG12_N4",
+    "MAG12_N5",
+    "MAG12_N6",
+    "NUC12_N1",
+    "NUC12_N2",
+    "NUC12_N3",
+    "NUC12_N4",
+    "NUC12_N5",
+    "TH12_N1",
+    "TH12_N2",
+    "TH12_N3"
+  ],
+  "unresolved_rag_node_references": [],
+  "cross_component_unresolved_references": [],
+  "notes": [
+    "No other KG JSON source found outside build/.",
+    "Runtime alternate KG definitions and compiled fallback not found in searched source paths.",
+    "Cycle test applies to prerequisite edges only.",
+    "Related concepts in RAG are descriptive aliases; validation behavior is in KnowledgeAssetLoader."
+  ]
+}

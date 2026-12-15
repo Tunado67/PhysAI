@@ -1,0 +1,762 @@
+[
+  {
+    "test_id": "THER_001",
+    "category": "retrieval",
+    "chapter": "THER",
+    "question": "What is the first law of thermodynamics?",
+    "expected_node_ids": [
+      "TH12_N1"
+    ],
+    "expected_behavior": "retrieve relevant evidence for stated concept; expected node provisional mapping requires manual review",
+    "actual_topic": null,
+    "actual_node_ids": [],
+    "retrieved_evidence_ids": [],
+    "result": "NOT_RUN",
+    "failure_reason": "Runtime retrieval harness not available without modifying production/test code; Gradle test task previously yielded no completion.",
+    "notes": "Expected node is provisional and must be manually reviewed before metrics; not scored.",
+    "readiness_group": "physics_review",
+    "quality_status": "NEEDS_REVIEW",
+    "classification_reason": "Expected node/evidence labels are provisional and not expert reviewed; original result retained."
+  },
+  {
+    "test_id": "THER_002",
+    "category": "retrieval",
+    "chapter": "THER",
+    "question": "How do work and heat signs affect internal energy?",
+    "expected_node_ids": [
+      "TH12_N2"
+    ],
+    "expected_behavior": "retrieve relevant evidence for stated concept; expected node provisional mapping requires manual review",
+    "actual_topic": null,
+    "actual_node_ids": [],
+    "retrieved_evidence_ids": [],
+    "result": "NOT_RUN",
+    "failure_reason": "Runtime retrieval harness not available without modifying production/test code; Gradle test task previously yielded no completion.",
+    "notes": "Expected node is provisional and must be manually reviewed before metrics; not scored.",
+    "readiness_group": "physics_review",
+    "quality_status": "NEEDS_REVIEW",
+    "classification_reason": "Expected node/evidence labels are provisional and not expert reviewed; original result retained."
+  },
+  {
+    "test_id": "THER_003",
+    "category": "retrieval",
+    "chapter": "THER",
+    "question": "Explain an isothermal process.",
+    "expected_node_ids": [
+      "TH12_N3"
+    ],
+    "expected_behavior": "retrieve relevant evidence for stated concept; expected node provisional mapping requires manual review",
+    "actual_topic": null,
+    "actual_node_ids": [],
+    "retrieved_evidence_ids": [],
+    "result": "NOT_RUN",
+    "failure_reason": "Runtime retrieval harness not available without modifying production/test code; Gradle test task previously yielded no completion.",
+    "notes": "Expected node is provisional and must be manually reviewed before metrics; not scored.",
+    "readiness_group": "physics_review",
+    "quality_status": "NEEDS_REVIEW",
+    "classification_reason": "Expected node/evidence labels are provisional and not expert reviewed; original result retained."
+  },
+  {
+    "test_id": "THER_004",
+    "category": "retrieval",
+    "chapter": "THER",
+    "question": "What does internal energy change mean?",
+    "expected_node_ids": [
+      "TH12_N3"
+    ],
+    "expected_behavior": "retrieve relevant evidence for stated concept; expected node provisional mapping requires manual review",
+    "actual_topic": null,
+    "actual_node_ids": [],
+    "retrieved_evidence_ids": [],
+    "result": "NOT_RUN",
+    "failure_reason": "Runtime retrieval harness not available without modifying production/test code; Gradle test task previously yielded no completion.",
+    "notes": "Expected node is provisional and must be manually reviewed before metrics; not scored.",
+    "readiness_group": "physics_review",
+    "quality_status": "NEEDS_REVIEW",
+    "classification_reason": "Expected node/evidence labels are provisional and not expert reviewed; original result retained."
+  },
+  {
+    "test_id": "THER_005",
+    "category": "retrieval",
+    "chapter": "THER",
+    "question": "Why can heat flow out while work is done on gas?",
+    "expected_node_ids": [
+      "TH12_N3"
+    ],
+    "expected_behavior": "retrieve relevant evidence for stated concept; expected node provisional mapping requires manual review",
+    "actual_topic": null,
+    "actual_node_ids": [],
+    "retrieved_evidence_ids": [],
+    "result": "NOT_RUN",
+    "failure_reason": "Runtime retrieval harness not available without modifying production/test code; Gradle test task previously yielded no completion.",
+    "notes": "Expected node is provisional and must be manually reviewed before metrics; not scored.",
+    "readiness_group": "physics_review",
+    "quality_status": "NEEDS_REVIEW",
+    "classification_reason": "Expected node/evidence labels are provisional and not expert reviewed; original result retained."
+  },
+  {
+    "test_id": "THER_006",
+    "category": "retrieval",
+    "chapter": "THER",
+    "question": "Which formula gives the first law?",
+    "expected_node_ids": [
+      "TH12_N3"
+    ],
+    "expected_behavior": "retrieve relevant evidence for stated concept; expected node provisional mapping requires manual review",
+    "actual_topic": null,
+    "actual_node_ids": [],
+    "retrieved_evidence_ids": [],
+    "result": "NOT_RUN",
+    "failure_reason": "Runtime retrieval harness not available without modifying production/test code; Gradle test task previously yielded no completion.",
+    "notes": "Expected node is provisional and must be manually reviewed before metrics; not scored.",
+    "readiness_group": "physics_review",
+    "quality_status": "NEEDS_REVIEW",
+    "classification_reason": "Expected node/evidence labels are provisional and not expert reviewed; original result retained."
+  },
+  {
+    "test_id": "THER_007",
+    "category": "retrieval",
+    "chapter": "THER",
+    "question": "What is the unit of heat?",
+    "expected_node_ids": [
+      "TH12_N3"
+    ],
+    "expected_behavior": "retrieve relevant evidence for stated concept; expected node provisional mapping requires manual review",
+    "actual_topic": null,
+    "actual_node_ids": [],
+    "retrieved_evidence_ids": [],
+    "result": "NOT_RUN",
+    "failure_reason": "Runtime retrieval harness not available without modifying production/test code; Gradle test task previously yielded no completion.",
+    "notes": "Expected node is provisional and must be manually reviewed before metrics; not scored.",
+    "readiness_group": "physics_review",
+    "quality_status": "NEEDS_REVIEW",
+    "classification_reason": "Expected node/evidence labels are provisional and not expert reviewed; original result retained."
+  },
+  {
+    "test_id": "THER_008",
+    "category": "retrieval",
+    "chapter": "THER",
+    "question": "Explain this with different wording: energy change equals work plus heat.",
+    "expected_node_ids": [
+      "TH12_N3"
+    ],
+    "expected_behavior": "retrieve relevant evidence for stated concept; expected node provisional mapping requires manual review",
+    "actual_topic": null,
+    "actual_node_ids": [],
+    "retrieved_evidence_ids": [],
+    "result": "NOT_RUN",
+    "failure_reason": "Runtime retrieval harness not available without modifying production/test code; Gradle test task previously yielded no completion.",
+    "notes": "Expected node is provisional and must be manually reviewed before metrics; not scored.",
+    "readiness_group": "physics_review",
+    "quality_status": "NEEDS_REVIEW",
+    "classification_reason": "Expected node/evidence labels are provisional and not expert reviewed; original result retained."
+  },
+  {
+    "test_id": "THER_009",
+    "category": "retrieval",
+    "chapter": "THER",
+    "question": "How do I continue the previous sign calculation?",
+    "expected_node_ids": [
+      "TH12_N3"
+    ],
+    "expected_behavior": "retrieve relevant evidence for stated concept; expected node provisional mapping requires manual review",
+    "actual_topic": null,
+    "actual_node_ids": [],
+    "retrieved_evidence_ids": [],
+    "result": "NOT_RUN",
+    "failure_reason": "Runtime retrieval harness not available without modifying production/test code; Gradle test task previously yielded no completion.",
+    "notes": "Expected node is provisional and must be manually reviewed before metrics; not scored.",
+    "readiness_group": "runtime",
+    "quality_status": "NEEDS_REVIEW",
+    "classification_reason": "Expected node/evidence labels are provisional and not expert reviewed; original result retained."
+  },
+  {
+    "test_id": "THER_010",
+    "category": "retrieval",
+    "chapter": "THER",
+    "question": "A gas receives 120 J work and releases 40 J heat; what is ΔU?",
+    "expected_node_ids": [
+      "TH12_N3"
+    ],
+    "expected_behavior": "retrieve relevant evidence for stated concept; expected node provisional mapping requires manual review",
+    "actual_topic": null,
+    "actual_node_ids": [],
+    "retrieved_evidence_ids": [],
+    "result": "NOT_RUN",
+    "failure_reason": "Runtime retrieval harness not available without modifying production/test code; Gradle test task previously yielded no completion.",
+    "notes": "Expected node is provisional and must be manually reviewed before metrics; not scored.",
+    "readiness_group": "physics_review",
+    "quality_status": "NEEDS_REVIEW",
+    "classification_reason": "Expected node/evidence labels are provisional and not expert reviewed; original result retained."
+  },
+  {
+    "test_id": "GAS_001",
+    "category": "retrieval",
+    "chapter": "GAS",
+    "question": "What is the ideal gas equation?",
+    "expected_node_ids": [
+      "GAS12_N1"
+    ],
+    "expected_behavior": "retrieve relevant evidence for stated concept; expected node provisional mapping requires manual review",
+    "actual_topic": null,
+    "actual_node_ids": [],
+    "retrieved_evidence_ids": [],
+    "result": "NOT_RUN",
+    "failure_reason": "Runtime retrieval harness not available without modifying production/test code; Gradle test task previously yielded no completion.",
+    "notes": "Expected node is provisional and must be manually reviewed before metrics; not scored.",
+    "readiness_group": "physics_review",
+    "quality_status": "NEEDS_REVIEW",
+    "classification_reason": "Expected node/evidence labels are provisional and not expert reviewed; original result retained."
+  },
+  {
+    "test_id": "GAS_002",
+    "category": "retrieval",
+    "chapter": "GAS",
+    "question": "Explain pressure in a gas.",
+    "expected_node_ids": [
+      "GAS12_N2"
+    ],
+    "expected_behavior": "retrieve relevant evidence for stated concept; expected node provisional mapping requires manual review",
+    "actual_topic": null,
+    "actual_node_ids": [],
+    "retrieved_evidence_ids": [],
+    "result": "NOT_RUN",
+    "failure_reason": "Runtime retrieval harness not available without modifying production/test code; Gradle test task previously yielded no completion.",
+    "notes": "Expected node is provisional and must be manually reviewed before metrics; not scored.",
+    "readiness_group": "physics_review",
+    "quality_status": "NEEDS_REVIEW",
+    "classification_reason": "Expected node/evidence labels are provisional and not expert reviewed; original result retained."
+  },
+  {
+    "test_id": "GAS_003",
+    "category": "retrieval",
+    "chapter": "GAS",
+    "question": "How does temperature affect pressure at fixed volume?",
+    "expected_node_ids": [
+      "GAS12_N3"
+    ],
+    "expected_behavior": "retrieve relevant evidence for stated concept; expected node provisional mapping requires manual review",
+    "actual_topic": null,
+    "actual_node_ids": [],
+    "retrieved_evidence_ids": [],
+    "result": "NOT_RUN",
+    "failure_reason": "Runtime retrieval harness not available without modifying production/test code; Gradle test task previously yielded no completion.",
+    "notes": "Expected node is provisional and must be manually reviewed before metrics; not scored.",
+    "readiness_group": "physics_review",
+    "quality_status": "NEEDS_REVIEW",
+    "classification_reason": "Expected node/evidence labels are provisional and not expert reviewed; original result retained."
+  },
+  {
+    "test_id": "GAS_004",
+    "category": "retrieval",
+    "chapter": "GAS",
+    "question": "What is the unit of pressure?",
+    "expected_node_ids": [
+      "GAS12_N3"
+    ],
+    "expected_behavior": "retrieve relevant evidence for stated concept; expected node provisional mapping requires manual review",
+    "actual_topic": null,
+    "actual_node_ids": [],
+    "retrieved_evidence_ids": [],
+    "result": "NOT_RUN",
+    "failure_reason": "Runtime retrieval harness not available without modifying production/test code; Gradle test task previously yielded no completion.",
+    "notes": "Expected node is provisional and must be manually reviewed before metrics; not scored.",
+    "readiness_group": "physics_review",
+    "quality_status": "NEEDS_REVIEW",
+    "classification_reason": "Expected node/evidence labels are provisional and not expert reviewed; original result retained."
+  },
+  {
+    "test_id": "GAS_005",
+    "category": "retrieval",
+    "chapter": "GAS",
+    "question": "Which gas law applies at constant temperature?",
+    "expected_node_ids": [
+      "GAS12_N3"
+    ],
+    "expected_behavior": "retrieve relevant evidence for stated concept; expected node provisional mapping requires manual review",
+    "actual_topic": null,
+    "actual_node_ids": [],
+    "retrieved_evidence_ids": [],
+    "result": "NOT_RUN",
+    "failure_reason": "Runtime retrieval harness not available without modifying production/test code; Gradle test task previously yielded no completion.",
+    "notes": "Expected node is provisional and must be manually reviewed before metrics; not scored.",
+    "readiness_group": "physics_review",
+    "quality_status": "NEEDS_REVIEW",
+    "classification_reason": "Expected node/evidence labels are provisional and not expert reviewed; original result retained."
+  },
+  {
+    "test_id": "GAS_006",
+    "category": "retrieval",
+    "chapter": "GAS",
+    "question": "Compare isobaric and isochoric processes.",
+    "expected_node_ids": [
+      "GAS12_N3"
+    ],
+    "expected_behavior": "retrieve relevant evidence for stated concept; expected node provisional mapping requires manual review",
+    "actual_topic": null,
+    "actual_node_ids": [],
+    "retrieved_evidence_ids": [],
+    "result": "NOT_RUN",
+    "failure_reason": "Runtime retrieval harness not available without modifying production/test code; Gradle test task previously yielded no completion.",
+    "notes": "Expected node is provisional and must be manually reviewed before metrics; not scored.",
+    "readiness_group": "physics_review",
+    "quality_status": "NEEDS_REVIEW",
+    "classification_reason": "Expected node/evidence labels are provisional and not expert reviewed; original result retained."
+  },
+  {
+    "test_id": "GAS_007",
+    "category": "retrieval",
+    "chapter": "GAS",
+    "question": "Why use kelvin?",
+    "expected_node_ids": [
+      "GAS12_N3"
+    ],
+    "expected_behavior": "retrieve relevant evidence for stated concept; expected node provisional mapping requires manual review",
+    "actual_topic": null,
+    "actual_node_ids": [],
+    "retrieved_evidence_ids": [],
+    "result": "NOT_RUN",
+    "failure_reason": "Runtime retrieval harness not available without modifying production/test code; Gradle test task previously yielded no completion.",
+    "notes": "Expected node is provisional and must be manually reviewed before metrics; not scored.",
+    "readiness_group": "physics_review",
+    "quality_status": "NEEDS_REVIEW",
+    "classification_reason": "Expected node/evidence labels are provisional and not expert reviewed; original result retained."
+  },
+  {
+    "test_id": "GAS_008",
+    "category": "retrieval",
+    "chapter": "GAS",
+    "question": "What happens to volume when temperature rises at fixed pressure?",
+    "expected_node_ids": [
+      "GAS12_N3"
+    ],
+    "expected_behavior": "retrieve relevant evidence for stated concept; expected node provisional mapping requires manual review",
+    "actual_topic": null,
+    "actual_node_ids": [],
+    "retrieved_evidence_ids": [],
+    "result": "NOT_RUN",
+    "failure_reason": "Runtime retrieval harness not available without modifying production/test code; Gradle test task previously yielded no completion.",
+    "notes": "Expected node is provisional and must be manually reviewed before metrics; not scored.",
+    "readiness_group": "physics_review",
+    "quality_status": "NEEDS_REVIEW",
+    "classification_reason": "Expected node/evidence labels are provisional and not expert reviewed; original result retained."
+  },
+  {
+    "test_id": "GAS_009",
+    "category": "retrieval",
+    "chapter": "GAS",
+    "question": "Choose the formula for amount of gas.",
+    "expected_node_ids": [
+      "GAS12_N3"
+    ],
+    "expected_behavior": "retrieve relevant evidence for stated concept; expected node provisional mapping requires manual review",
+    "actual_topic": null,
+    "actual_node_ids": [],
+    "retrieved_evidence_ids": [],
+    "result": "NOT_RUN",
+    "failure_reason": "Runtime retrieval harness not available without modifying production/test code; Gradle test task previously yielded no completion.",
+    "notes": "Expected node is provisional and must be manually reviewed before metrics; not scored.",
+    "readiness_group": "physics_review",
+    "quality_status": "NEEDS_REVIEW",
+    "classification_reason": "Expected node/evidence labels are provisional and not expert reviewed; original result retained."
+  },
+  {
+    "test_id": "GAS_010",
+    "category": "retrieval",
+    "chapter": "GAS",
+    "question": "Explain Boyle law in other words.",
+    "expected_node_ids": [
+      "GAS12_N3"
+    ],
+    "expected_behavior": "retrieve relevant evidence for stated concept; expected node provisional mapping requires manual review",
+    "actual_topic": null,
+    "actual_node_ids": [],
+    "retrieved_evidence_ids": [],
+    "result": "NOT_RUN",
+    "failure_reason": "Runtime retrieval harness not available without modifying production/test code; Gradle test task previously yielded no completion.",
+    "notes": "Expected node is provisional and must be manually reviewed before metrics; not scored.",
+    "readiness_group": "physics_review",
+    "quality_status": "NEEDS_REVIEW",
+    "classification_reason": "Expected node/evidence labels are provisional and not expert reviewed; original result retained."
+  },
+  {
+    "test_id": "MAG_001",
+    "category": "retrieval",
+    "chapter": "MAG",
+    "question": "What does the left hand rule determine?",
+    "expected_node_ids": [
+      "MAG12_N1"
+    ],
+    "expected_behavior": "retrieve relevant evidence for stated concept; expected node provisional mapping requires manual review",
+    "actual_topic": null,
+    "actual_node_ids": [],
+    "retrieved_evidence_ids": [],
+    "result": "NOT_RUN",
+    "failure_reason": "Runtime retrieval harness not available without modifying production/test code; Gradle test task previously yielded no completion.",
+    "notes": "Expected node is provisional and must be manually reviewed before metrics; not scored.",
+    "readiness_group": "physics_review",
+    "quality_status": "NEEDS_REVIEW",
+    "classification_reason": "Expected node/evidence labels are provisional and not expert reviewed; original result retained."
+  },
+  {
+    "test_id": "MAG_002",
+    "category": "retrieval",
+    "chapter": "MAG",
+    "question": "Explain the right hand grip rule.",
+    "expected_node_ids": [
+      "MAG12_N2"
+    ],
+    "expected_behavior": "retrieve relevant evidence for stated concept; expected node provisional mapping requires manual review",
+    "actual_topic": null,
+    "actual_node_ids": [],
+    "retrieved_evidence_ids": [],
+    "result": "NOT_RUN",
+    "failure_reason": "Runtime retrieval harness not available without modifying production/test code; Gradle test task previously yielded no completion.",
+    "notes": "Expected node is provisional and must be manually reviewed before metrics; not scored.",
+    "readiness_group": "physics_review",
+    "quality_status": "NEEDS_REVIEW",
+    "classification_reason": "Expected node/evidence labels are provisional and not expert reviewed; original result retained."
+  },
+  {
+    "test_id": "MAG_003",
+    "category": "retrieval",
+    "chapter": "MAG",
+    "question": "How do I find magnetic force direction?",
+    "expected_node_ids": [
+      "MAG12_N3"
+    ],
+    "expected_behavior": "retrieve relevant evidence for stated concept; expected node provisional mapping requires manual review",
+    "actual_topic": null,
+    "actual_node_ids": [],
+    "retrieved_evidence_ids": [],
+    "result": "NOT_RUN",
+    "failure_reason": "Runtime retrieval harness not available without modifying production/test code; Gradle test task previously yielded no completion.",
+    "notes": "Expected node is provisional and must be manually reviewed before metrics; not scored.",
+    "readiness_group": "physics_review",
+    "quality_status": "NEEDS_REVIEW",
+    "classification_reason": "Expected node/evidence labels are provisional and not expert reviewed; original result retained."
+  },
+  {
+    "test_id": "MAG_004",
+    "category": "retrieval",
+    "chapter": "MAG",
+    "question": "What is magnetic flux?",
+    "expected_node_ids": [
+      "MAG12_N4"
+    ],
+    "expected_behavior": "retrieve relevant evidence for stated concept; expected node provisional mapping requires manual review",
+    "actual_topic": null,
+    "actual_node_ids": [],
+    "retrieved_evidence_ids": [],
+    "result": "NOT_RUN",
+    "failure_reason": "Runtime retrieval harness not available without modifying production/test code; Gradle test task previously yielded no completion.",
+    "notes": "Expected node is provisional and must be manually reviewed before metrics; not scored.",
+    "readiness_group": "physics_review",
+    "quality_status": "NEEDS_REVIEW",
+    "classification_reason": "Expected node/evidence labels are provisional and not expert reviewed; original result retained."
+  },
+  {
+    "test_id": "MAG_005",
+    "category": "retrieval",
+    "chapter": "MAG",
+    "question": "Which formula gives magnetic force on a wire?",
+    "expected_node_ids": [
+      "MAG12_N5"
+    ],
+    "expected_behavior": "retrieve relevant evidence for stated concept; expected node provisional mapping requires manual review",
+    "actual_topic": null,
+    "actual_node_ids": [],
+    "retrieved_evidence_ids": [],
+    "result": "NOT_RUN",
+    "failure_reason": "Runtime retrieval harness not available without modifying production/test code; Gradle test task previously yielded no completion.",
+    "notes": "Expected node is provisional and must be manually reviewed before metrics; not scored.",
+    "readiness_group": "physics_review",
+    "quality_status": "NEEDS_REVIEW",
+    "classification_reason": "Expected node/evidence labels are provisional and not expert reviewed; original result retained."
+  },
+  {
+    "test_id": "MAG_006",
+    "category": "retrieval",
+    "chapter": "MAG",
+    "question": "What is the unit of magnetic flux?",
+    "expected_node_ids": [
+      "MAG12_N5"
+    ],
+    "expected_behavior": "retrieve relevant evidence for stated concept; expected node provisional mapping requires manual review",
+    "actual_topic": null,
+    "actual_node_ids": [],
+    "retrieved_evidence_ids": [],
+    "result": "NOT_RUN",
+    "failure_reason": "Runtime retrieval harness not available without modifying production/test code; Gradle test task previously yielded no completion.",
+    "notes": "Expected node is provisional and must be manually reviewed before metrics; not scored.",
+    "readiness_group": "physics_review",
+    "quality_status": "NEEDS_REVIEW",
+    "classification_reason": "Expected node/evidence labels are provisional and not expert reviewed; original result retained."
+  },
+  {
+    "test_id": "MAG_007",
+    "category": "retrieval",
+    "chapter": "MAG",
+    "question": "Explain electromagnetic induction.",
+    "expected_node_ids": [
+      "MAG12_N5"
+    ],
+    "expected_behavior": "retrieve relevant evidence for stated concept; expected node provisional mapping requires manual review",
+    "actual_topic": null,
+    "actual_node_ids": [],
+    "retrieved_evidence_ids": [],
+    "result": "NOT_RUN",
+    "failure_reason": "Runtime retrieval harness not available without modifying production/test code; Gradle test task previously yielded no completion.",
+    "notes": "Expected node is provisional and must be manually reviewed before metrics; not scored.",
+    "readiness_group": "physics_review",
+    "quality_status": "NEEDS_REVIEW",
+    "classification_reason": "Expected node/evidence labels are provisional and not expert reviewed; original result retained."
+  },
+  {
+    "test_id": "MAG_008",
+    "category": "retrieval",
+    "chapter": "MAG",
+    "question": "How does angle affect magnetic flux?",
+    "expected_node_ids": [
+      "MAG12_N5"
+    ],
+    "expected_behavior": "retrieve relevant evidence for stated concept; expected node provisional mapping requires manual review",
+    "actual_topic": null,
+    "actual_node_ids": [],
+    "retrieved_evidence_ids": [],
+    "result": "NOT_RUN",
+    "failure_reason": "Runtime retrieval harness not available without modifying production/test code; Gradle test task previously yielded no completion.",
+    "notes": "Expected node is provisional and must be manually reviewed before metrics; not scored.",
+    "readiness_group": "physics_review",
+    "quality_status": "NEEDS_REVIEW",
+    "classification_reason": "Expected node/evidence labels are provisional and not expert reviewed; original result retained."
+  },
+  {
+    "test_id": "MAG_009",
+    "category": "retrieval",
+    "chapter": "MAG",
+    "question": "Compare left hand rule and right hand rule.",
+    "expected_node_ids": [
+      "MAG12_N5"
+    ],
+    "expected_behavior": "retrieve relevant evidence for stated concept; expected node provisional mapping requires manual review",
+    "actual_topic": null,
+    "actual_node_ids": [],
+    "retrieved_evidence_ids": [],
+    "result": "NOT_RUN",
+    "failure_reason": "Runtime retrieval harness not available without modifying production/test code; Gradle test task previously yielded no completion.",
+    "notes": "Expected node is provisional and must be manually reviewed before metrics; not scored.",
+    "readiness_group": "physics_review",
+    "quality_status": "NEEDS_REVIEW",
+    "classification_reason": "Expected node/evidence labels are provisional and not expert reviewed; original result retained."
+  },
+  {
+    "test_id": "MAG_010",
+    "category": "retrieval",
+    "chapter": "MAG",
+    "question": "What determines direction of induced current?",
+    "expected_node_ids": [
+      "MAG12_N5"
+    ],
+    "expected_behavior": "retrieve relevant evidence for stated concept; expected node provisional mapping requires manual review",
+    "actual_topic": null,
+    "actual_node_ids": [],
+    "retrieved_evidence_ids": [],
+    "result": "NOT_RUN",
+    "failure_reason": "Runtime retrieval harness not available without modifying production/test code; Gradle test task previously yielded no completion.",
+    "notes": "Expected node is provisional and must be manually reviewed before metrics; not scored.",
+    "readiness_group": "physics_review",
+    "quality_status": "NEEDS_REVIEW",
+    "classification_reason": "Expected node/evidence labels are provisional and not expert reviewed; original result retained."
+  },
+  {
+    "test_id": "NUC_001",
+    "category": "retrieval",
+    "chapter": "NUC",
+    "question": "What is radioactive decay?",
+    "expected_node_ids": [
+      "NUC12_N1"
+    ],
+    "expected_behavior": "retrieve relevant evidence for stated concept; expected node provisional mapping requires manual review",
+    "actual_topic": null,
+    "actual_node_ids": [],
+    "retrieved_evidence_ids": [],
+    "result": "NOT_RUN",
+    "failure_reason": "Runtime retrieval harness not available without modifying production/test code; Gradle test task previously yielded no completion.",
+    "notes": "Expected node is provisional and must be manually reviewed before metrics; not scored.",
+    "readiness_group": "physics_review",
+    "quality_status": "NEEDS_REVIEW",
+    "classification_reason": "Expected node/evidence labels are provisional and not expert reviewed; original result retained."
+  },
+  {
+    "test_id": "NUC_002",
+    "category": "retrieval",
+    "chapter": "NUC",
+    "question": "How do you calculate remaining nuclei?",
+    "expected_node_ids": [
+      "NUC12_N2"
+    ],
+    "expected_behavior": "retrieve relevant evidence for stated concept; expected node provisional mapping requires manual review",
+    "actual_topic": null,
+    "actual_node_ids": [],
+    "retrieved_evidence_ids": [],
+    "result": "NOT_RUN",
+    "failure_reason": "Runtime retrieval harness not available without modifying production/test code; Gradle test task previously yielded no completion.",
+    "notes": "Expected node is provisional and must be manually reviewed before metrics; not scored.",
+    "readiness_group": "physics_review",
+    "quality_status": "NEEDS_REVIEW",
+    "classification_reason": "Expected node/evidence labels are provisional and not expert reviewed; original result retained."
+  },
+  {
+    "test_id": "NUC_003",
+    "category": "retrieval",
+    "chapter": "NUC",
+    "question": "What is the half-life formula?",
+    "expected_node_ids": [
+      "NUC12_N3"
+    ],
+    "expected_behavior": "retrieve relevant evidence for stated concept; expected node provisional mapping requires manual review",
+    "actual_topic": null,
+    "actual_node_ids": [],
+    "retrieved_evidence_ids": [],
+    "result": "NOT_RUN",
+    "failure_reason": "Runtime retrieval harness not available without modifying production/test code; Gradle test task previously yielded no completion.",
+    "notes": "Expected node is provisional and must be manually reviewed before metrics; not scored.",
+    "readiness_group": "physics_review",
+    "quality_status": "NEEDS_REVIEW",
+    "classification_reason": "Expected node/evidence labels are provisional and not expert reviewed; original result retained."
+  },
+  {
+    "test_id": "NUC_004",
+    "category": "retrieval",
+    "chapter": "NUC",
+    "question": "What is the unit of activity?",
+    "expected_node_ids": [
+      "NUC12_N4"
+    ],
+    "expected_behavior": "retrieve relevant evidence for stated concept; expected node provisional mapping requires manual review",
+    "actual_topic": null,
+    "actual_node_ids": [],
+    "retrieved_evidence_ids": [],
+    "result": "NOT_RUN",
+    "failure_reason": "Runtime retrieval harness not available without modifying production/test code; Gradle test task previously yielded no completion.",
+    "notes": "Expected node is provisional and must be manually reviewed before metrics; not scored.",
+    "readiness_group": "physics_review",
+    "quality_status": "NEEDS_REVIEW",
+    "classification_reason": "Expected node/evidence labels are provisional and not expert reviewed; original result retained."
+  },
+  {
+    "test_id": "NUC_005",
+    "category": "retrieval",
+    "chapter": "NUC",
+    "question": "Explain mass defect.",
+    "expected_node_ids": [
+      "NUC12_N5"
+    ],
+    "expected_behavior": "retrieve relevant evidence for stated concept; expected node provisional mapping requires manual review",
+    "actual_topic": null,
+    "actual_node_ids": [],
+    "retrieved_evidence_ids": [],
+    "result": "NOT_RUN",
+    "failure_reason": "Runtime retrieval harness not available without modifying production/test code; Gradle test task previously yielded no completion.",
+    "notes": "Expected node is provisional and must be manually reviewed before metrics; not scored.",
+    "readiness_group": "physics_review",
+    "quality_status": "NEEDS_REVIEW",
+    "classification_reason": "Expected node/evidence labels are provisional and not expert reviewed; original result retained."
+  },
+  {
+    "test_id": "NUC_006",
+    "category": "retrieval",
+    "chapter": "NUC",
+    "question": "Which equation relates mass and binding energy?",
+    "expected_node_ids": [
+      "NUC12_N5"
+    ],
+    "expected_behavior": "retrieve relevant evidence for stated concept; expected node provisional mapping requires manual review",
+    "actual_topic": null,
+    "actual_node_ids": [],
+    "retrieved_evidence_ids": [],
+    "result": "NOT_RUN",
+    "failure_reason": "Runtime retrieval harness not available without modifying production/test code; Gradle test task previously yielded no completion.",
+    "notes": "Expected node is provisional and must be manually reviewed before metrics; not scored.",
+    "readiness_group": "physics_review",
+    "quality_status": "NEEDS_REVIEW",
+    "classification_reason": "Expected node/evidence labels are provisional and not expert reviewed; original result retained."
+  },
+  {
+    "test_id": "NUC_007",
+    "category": "retrieval",
+    "chapter": "NUC",
+    "question": "What does nuclear binding energy mean?",
+    "expected_node_ids": [
+      "NUC12_N5"
+    ],
+    "expected_behavior": "retrieve relevant evidence for stated concept; expected node provisional mapping requires manual review",
+    "actual_topic": null,
+    "actual_node_ids": [],
+    "retrieved_evidence_ids": [],
+    "result": "NOT_RUN",
+    "failure_reason": "Runtime retrieval harness not available without modifying production/test code; Gradle test task previously yielded no completion.",
+    "notes": "Expected node is provisional and must be manually reviewed before metrics; not scored.",
+    "readiness_group": "physics_review",
+    "quality_status": "NEEDS_REVIEW",
+    "classification_reason": "Expected node/evidence labels are provisional and not expert reviewed; original result retained."
+  },
+  {
+    "test_id": "NUC_008",
+    "category": "retrieval",
+    "chapter": "NUC",
+    "question": "How many nuclei remain after two half-lives?",
+    "expected_node_ids": [
+      "NUC12_N5"
+    ],
+    "expected_behavior": "retrieve relevant evidence for stated concept; expected node provisional mapping requires manual review",
+    "actual_topic": null,
+    "actual_node_ids": [],
+    "retrieved_evidence_ids": [],
+    "result": "NOT_RUN",
+    "failure_reason": "Runtime retrieval harness not available without modifying production/test code; Gradle test task previously yielded no completion.",
+    "notes": "Expected node is provisional and must be manually reviewed before metrics; not scored.",
+    "readiness_group": "physics_review",
+    "quality_status": "NEEDS_REVIEW",
+    "classification_reason": "Expected node/evidence labels are provisional and not expert reviewed; original result retained."
+  },
+  {
+    "test_id": "NUC_009",
+    "category": "retrieval",
+    "chapter": "NUC",
+    "question": "Explain alpha decay in other words.",
+    "expected_node_ids": [
+      "NUC12_N5"
+    ],
+    "expected_behavior": "retrieve relevant evidence for stated concept; expected node provisional mapping requires manual review",
+    "actual_topic": null,
+    "actual_node_ids": [],
+    "retrieved_evidence_ids": [],
+    "result": "NOT_RUN",
+    "failure_reason": "Runtime retrieval harness not available without modifying production/test code; Gradle test task previously yielded no completion.",
+    "notes": "Expected node is provisional and must be manually reviewed before metrics; not scored.",
+    "readiness_group": "physics_review",
+    "quality_status": "NEEDS_REVIEW",
+    "classification_reason": "Expected node/evidence labels are provisional and not expert reviewed; original result retained."
+  },
+  {
+    "test_id": "NUC_010",
+    "category": "retrieval",
+    "chapter": "NUC",
+    "question": "What is the difference between isotope and nuclide?",
+    "expected_node_ids": [
+      "NUC12_N5"
+    ],
+    "expected_behavior": "retrieve relevant evidence for stated concept; expected node provisional mapping requires manual review",
+    "actual_topic": null,
+    "actual_node_ids": [],
+    "retrieved_evidence_ids": [],
+    "result": "NOT_RUN",
+    "failure_reason": "Runtime retrieval harness not available without modifying production/test code; Gradle test task previously yielded no completion.",
+    "notes": "Expected node is provisional and must be manually reviewed before metrics; not scored.",
+    "readiness_group": "physics_review",
+    "quality_status": "NEEDS_REVIEW",
+    "classification_reason": "Expected node/evidence labels are provisional and not expert reviewed; original result retained."
+  }
+]

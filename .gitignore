@@ -1,0 +1,34 @@
+# Gradle / Android generated outputs
+.gradle/
+**/build/
+.externalNativeBuild/
+.cxx/
+captures/
+
+# Machine-local configuration and secrets
+local.properties
+*.jks
+*.keystore
+*.p12
+*.pem
+.env
+.env.*
+!.env.example
+secrets.properties
+**/secrets.properties
+
+# Android Studio local state; review shareable project settings individually
+.idea/caches/
+.idea/libraries/
+.idea/workspace.xml
+.idea/tasks.xml
+.idea/usage.statistics.xml
+.idea/dictionaries/
+.idea/shelf/
+*.iml
+
+# OS/temp
+.DS_Store
+Thumbs.db
+*.log
+*.tmp
