@@ -23,6 +23,9 @@ import com.github.aiedu.data.engine.ProblemNodeRouter
 import com.github.aiedu.data.engine.RagCorpus
 import com.github.aiedu.data.engine.RagFormulaResponseMatcher
 import com.github.aiedu.data.engine.RagRetrieval
+import com.github.aiedu.data.engine.KnowledgeRetriever
+import com.github.aiedu.data.engine.LegacyCorpusRetriever
+import com.github.aiedu.data.engine.RetrievalRequest
 import com.github.aiedu.data.engine.SocraticReplyFormatter
 import com.github.aiedu.data.engine.SocraticTurnMode
 import com.github.aiedu.data.engine.SmallLlmPromptBuilder
@@ -62,7 +65,8 @@ class LearningRepository(
     private val ragCorpus: RagCorpus,
     private val byokClient: ByokLlmClient = ByokLlmClient(),
     private val localFirstTutoring: Boolean = BuildConfig.LOCAL_FIRST_TUTORING,
-    private val modelInference: SmallLlmInference? = null
+    private val modelInference: SmallLlmInference? = null,
+    private val knowledgeRetriever: KnowledgeRetriever = LegacyCorpusRetriever(ragCorpus)
 ) {
     private val gson = Gson()
     private val socraticEngine = OnDeviceSocraticEngine(kgDocument)
@@ -898,7 +902,15 @@ class LearningRepository(
             val retrieval = if (!isGrounded) {
                 com.github.aiedu.data.engine.RagRetrieval(emptyList(), emptyList(), effectiveRetrievalQuery)
             } else {
-                ragCorpus.retrieve(
+                val adapted = knowledgeRetriever.retrieve(
+                    RetrievalRequest(
+                        nodeIds = retrievalNodeIds,
+                        query = effectiveRetrievalQuery,
+                        limit = 1,
+                        preferredNodeId = request.nodeId
+                    )
+                )
+                adapted.legacyRetrieval ?: ragCorpus.retrieve(
                     retrievalNodeIds,
                     effectiveRetrievalQuery,
                     limit = 1,
